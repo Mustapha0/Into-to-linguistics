@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Head movement · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 5, title: "Head movement", minutes: 9, next: '../ch06/' };
+
+const { N, W, TR } = K;
+const BEATS = [
+  K.intro('intro', 'Chapter 5', 'Head movement', 'How heads move to higher heads'),
+  K.points('tc', 'T-to-C', 'Auxiliary inversion is T-to-C movement', [
+    'In questions, an auxiliary moves from T of TP into C of CP.',
+    'C is strong: perhaps it contains a null question particle Q, which is affixal and carries a strong tense feature.',
+    'Movement is copying plus deletion: a copy of the auxiliary merges with Q in C, then the original in T is deleted.',
+  ]),
+  K.tree('t1', 'Auxiliary inversion',
+    N('CP', [W('C', 'can', { id: 'c' }), N('TP', [W('D', 'you'), N('T′', [TR('T', 'can', 'tt'), W('V', 'help')])])]),
+    [{ t: 'The auxiliary can is first merged in T.', hl: ['tt'] },
+     { t: 'Main-clause C is strong, so it attracts the auxiliary.', hl: ['c'] },
+     { t: 'A copy of can merges with Q in C; the original in T is deleted.', hl: ['c', 'tt'], arr: ['a1'] }],
+    [{ id: 'a1', from: 'tt', to: 'c', kind: 'head' }]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-tc', q: 'Why does an auxiliary move to C in a main-clause question?',
+    o: ['T is empty and must be filled', 'C is strong and attracts the auxiliary in T', 'The subject needs case from C'], a: 1,
+    yes: 'Right: strong C attracts the auxiliary.',
+    w: ['T is not empty: it hosts the auxiliary to begin with.', 'Case is not what drives inversion here.'],
+  }]),
+  K.points('vt', 'V-to-T', 'V-to-T movement', [
+    { t: 'In Elizabethan English main verbs could raise to T.', e: 'I care not for her' },
+    'In present-day English, a Tns affix in T lowers onto the main verb by Affix Hopping.',
+    'The conjecture: T is strong in languages with rich subject–verb agreement and weak with poor agreement.',
+    'Present-day English keeps a last vestige: be, have and narrow-scope modals raise to T.',
+  ]),
+  K.points('hmc', 'Head Movement Constraint', 'The Head Movement Constraint', [
+    'T-to-C and V-to-T are two reflexes of one Head Movement operation.',
+    'The Head Movement Constraint: a head can only move to the next highest head, so movement is stepwise (successive cyclic).',
+    'Finite T in present-day English can attract an auxiliary, but not a main verb.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-hmc', q: 'What does the Head Movement Constraint require?',
+    o: ['Heads may skip any intervening head', 'A head moves only to the next highest head, stepwise', 'Heads move only to specifier positions'], a: 1,
+    yes: 'Right: head movement is strictly local and successive cyclic.',
+    w: ['Skipping is exactly what the constraint forbids.', 'Head movement targets head positions, not specifiers.'],
+  }]),
+  K.points('neg', 'Negation and do-support', 'Negation and do-support', [
+    'Not is analysed as the specifier of a NegP, headed by ne in Chaucerian English and null in present-day English.',
+    'Shakespearean He heard not that involves the verb moving V to NEG to T.',
+    'The syntax hands a finished structure to PF. An unattached Tns affix lowers onto an overt verb below it (Affix Hopping).',
+    'If there is no such verb, dummy do is attached to the affix: do-Support.',
+  ]),
+  K.quiz('q3', 'Quick check', [{
+    id: 'c-do', q: 'When an unattached Tns affix has no overt verb to lower onto, what happens in PF?',
+    o: ['The tense is deleted', 'Dummy do is attached to the affix', 'The subject moves to C'], a: 1,
+    yes: 'Right: this is do-Support.',
+    w: ['Tense is not simply dropped: it is spelled out.', 'Subject movement is not triggered by PF.'],
+  }]),
+  K.points('nom', 'Nominals', 'Head movement in nominals', [
+    { t: 'Italian nouns raise to a Num(ber) head between D and N.', e: 'la grande invasione italiana dell’Albania' },
+    { t: 'In some languages nouns raise still further, to attach to D.', e: 'Norwegian: bøkene hans, ‘books.the his’' },
+  ]),
+  K.summary('wrap', [
+    'Auxiliary inversion is T-to-C movement, driven by a strong C.',
+    'Verbs used to raise to T in Elizabethan English; today only auxiliaries do, and main verbs get tense by Affix Hopping or do-Support.',
+    'Head movement is local (Head Movement Constraint) and also applies in nominals.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-rich', q: 'According to the chapter’s conjecture, T is strong in languages with…',
+      o: ['No auxiliaries', 'Null complementisers', 'Rich subject–verb agreement morphology'], a: 2,
+      yes: 'Right: rich agreement goes with a strong T.',
+      w: ['Auxiliaries are not the criterion.', 'Complementisers are not the criterion.'] },
+    { id: 'p-raise', q: 'Which items still raise to finite T in present-day English?',
+      o: ['All main verbs', 'Be, have and narrow-scope modal auxiliaries', 'Only the verb do'], a: 1,
+      yes: 'Right: this is the last vestige of V-to-T raising.',
+      w: ['Main verbs no longer raise.', 'Do is inserted by do-Support, not raised.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

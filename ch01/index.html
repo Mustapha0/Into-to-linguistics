@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 1, title: "Grammar", minutes: 8, next: '../ch02/' };
+
+const BEATS = [
+  K.intro('intro', 'Chapter 1', 'Grammar', 'What a grammar is a model of, and how children acquire one'),
+  K.points('two', 'Two views of grammar', 'Two ways to study grammar', [
+    'Traditional grammar is taxonomic: it lists the phrase, clause and sentence types found in a language.',
+    'Chomsky takes a cognitive approach: a grammar models the internalised competence of a native speaker, the I-language.',
+    'The aim is a theory of Universal Grammar (UG): universal, explanatory and constrained.',
+    'Grammars should be descriptively adequate yet minimally complex, and so learnable.',
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-ilang', q: 'On Chomsky’s cognitive approach, what does a grammar model?',
+    o: ['The internalised grammatical competence of a native speaker', 'A list of the sentence types found in a language', 'The spelling rules of a standard variety'], a: 0,
+    yes: 'Right: that internalised competence is the speaker’s I-language.',
+    w: ['Listing types is the taxonomic approach of traditional grammar.', 'Chomsky’s focus is knowledge in the speaker’s mind, not spelling conventions.'],
+  }]),
+  K.points('acq', 'Language acquisition', 'How children acquire grammar', [
+    'For about a year and a half, a child’s speech shows little grammatical development.',
+    'Then, during the following year, most of the grammar of the language is acquired.',
+    'Innateness hypothesis: the course of acquisition is genetically predetermined by an innate language faculty.',
+    'That faculty incorporates UG: universal principles that determine how grammatical operations work.',
+  ]),
+  K.compare('pp', 'Principles and parameters', 'Principles and parameters', [
+    { h: 'Principles', color: COL.good, items: ['Universal: part of UG.', 'Example: syntactic operations are constrained by a Locality Principle.'] },
+    { h: 'Parameters', color: COL.whole, items: ['Vary across languages.', 'Each has two alternative settings.', 'Wh-Parameter', 'Null-Subject Parameter', 'Head-Position Parameter'] },
+  ]),
+  K.points('set', 'Parameter-setting', 'Acquiring a grammar', [
+    'Acquisition has two tasks: lexical learning (a vocabulary) and parameter-setting.',
+    'Parameters are binary, so children should set them correctly from the onset of multiword speech.',
+    'Evidence suggests English-speaking children set the Head-Position Parameter at head-first from their earliest multiword utterances.',
+    'Children use positive evidence: they hear specific structures, such as head-first, null-subject or wh-movement structures.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-early', q: 'Why do children’s earliest multiword utterances matter for parameter-setting?',
+    o: ['They show that children memorise whole sentences', 'If parameters are binary, we expect correct settings from the start, and early English speech is head-first', 'They show that English has no parameters'], a: 1,
+    yes: 'Right: binary parameters predict correct setting from the very start of multiword speech.',
+    w: ['The argument is about parameter settings, not memorised sentences.', 'The evidence supports parameters rather than denying them.'],
+  }]),
+  K.summary('wrap', [
+    'A grammar models the I-language, and the goal is a theory of Universal Grammar.',
+    'Language is acquired fast because of an innate faculty containing universal principles.',
+    'Grammars differ by binary parameters; children set them using positive evidence.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-par', q: 'Which pair names two of the three parameters discussed in the chapter?',
+      o: ['Tense Parameter and Case Parameter', 'Wh-Parameter and Null-Subject Parameter', 'Locality Parameter and EPP Parameter'], a: 1,
+      yes: 'Right: the three are the Wh-, Null-Subject and Head-Position Parameters.',
+      w: ['Neither of those was among the three discussed.', 'Locality is a principle, not a parameter.'] },
+    { id: 'p-loc', q: 'What kind of thing is the Locality Principle?',
+      o: ['A universal principle constraining syntactic operations', 'A parameter with two settings', 'A rule learned from positive evidence in each language'], a: 0,
+      yes: 'Right: it is part of UG and constrains operations in every language.',
+      w: ['Parameters vary between languages; principles do not.', 'Universal principles are innate rather than learned.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

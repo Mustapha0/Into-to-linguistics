@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wh-movement · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 6, title: "Wh-movement", minutes: 8, next: '../ch07/' };
+
+const { N, W, TR } = K;
+const BEATS = [
+  K.intro('intro', 'Chapter 6', 'Wh-movement', 'Questions, exclamatives and relatives: movement to spec-CP'),
+  K.points('q', 'Wh-questions', 'Main-clause wh-questions', [
+    'They are CPs headed by a C that attracts a tensed auxiliary (head movement) and a wh-expression into spec-CP (wh-movement).',
+    'A moved wh-expression leaves a null copy at its extraction site; earlier work called it a trace.',
+    'Evidence for copies: wanna-contraction, preposition-copying, wh-copying, split spellout and operator–variable binding.',
+  ]),
+  K.tree('t1', 'A wh-question',
+    N('CP', [W('D', 'what', { id: 'wh' }), N('C′', [W('C', 'did', { id: 'c' }), N('TP', [W('D', 'you'), N('T′', [TR('T', 'did', 'tt'), N('VP', [W('V', 'say'), TR('D', 'what', 'tw')])])])])]),
+    [{ t: 'Say merges with what as its object.', hl: ['tw'] },
+     { t: 'C carries [wh], [epp] and [tns] features.', hl: ['c'] },
+     { t: 'The [tns] feature attracts the auxiliary: did moves from T to C.', hl: ['c', 'tt'], arr: ['a1'] },
+     { t: 'The [wh, epp] features attract what to spec-CP, leaving a copy.', hl: ['wh', 'tw'], arr: ['a2'] }],
+    [{ id: 'a1', from: 'tt', to: 'c', kind: 'head' }, { id: 'a2', from: 'tw', to: 'wh', kind: 'abar' }]),
+  K.points('attr', 'What C attracts', 'Why C attracts what it does', [
+    'C carries [wh] and [epp] features: it attracts a wh-expression it c-commands to move to spec-CP.',
+    'Attract Closest Principle: in multiple wh-questions, C attracts the closest wh-expression it c-commands.',
+    'Main-clause C also has a [tns] feature, which attracts T rather than TP.',
+    'Constituent Structure Constraint: only a head can occupy a head position, and only a maximal projection a specifier position.',
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-acp', q: 'In a multiple wh-question, which wh-expression does C attract?',
+    o: ['The one furthest away', 'Both at once', 'The closest one it c-commands'], a: 2,
+    yes: 'Right: this is the Attract Closest Principle.',
+    w: ['Attraction goes to the closest, not the furthest.', 'C attracts one wh-expression into its specifier.'],
+  }]),
+  K.points('other', 'Other wh-clauses', 'Other wh-structures', [
+    'Wh-subject questions (Who called the police?) have no auxiliary inversion.',
+    'Pied-piping: in formal English a preposition travels along with the wh-expression.',
+    'Yes–no questions contain a null question operator, a null counterpart of whether, in spec-CP.',
+    'Exclamatives are CPs whose C has [wh, epp] but no [tns]: wh-movement without auxiliary inversion.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-excl', q: 'Why do exclamatives show wh-movement without auxiliary inversion?',
+    o: ['C has [tns] but no [wh] feature', 'C has [wh, epp] but no [tns] feature', 'They have no CP'], a: 1,
+    yes: 'Right: no [tns] feature means nothing attracts the auxiliary.',
+    w: ['Without [wh] there would be no wh-movement.', 'Exclamatives are CPs: the wh-expression lands in spec-CP.'],
+  }]),
+  K.points('rel', 'Relative clauses', 'Relative clauses', [
+    'Relatives involve movement of a wh-expression containing a relative pronoun to spec-CP.',
+    'The relative pronoun may receive a null spellout in spec-CP: optionally in finite clauses, obligatorily in infinitives.',
+    'That-relatives also move a wh-pronoun, with obligatory null spellout (Multiply Filled COMP Filter).',
+    'Interrogative, exclamative and relative wh-expressions all end up in an A-bar position.',
+  ]),
+  K.summary('wrap', [
+    'Wh-questions combine T-to-C head movement with wh-movement to spec-CP, leaving copies.',
+    'C’s features (wh, epp, tns) decide what moves, following the Attract Closest Principle.',
+    'Interrogatives, exclamatives and relatives all show A-bar movement to spec-CP.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-copy', q: 'What does a moved wh-expression leave behind?',
+      o: ['Nothing at all', 'A null copy at its extraction site', 'An overt pronoun in every case'], a: 1,
+      yes: 'Right: earlier work called the copy a trace.',
+      w: ['There is evidence (e.g. wanna-contraction) that something remains.', 'The copy is normally null, not an overt pronoun.'] },
+    { id: 'p-abar', q: 'Wh-movement to spec-CP is an instance of…',
+      o: ['A-movement', 'A-bar movement', 'Head movement'], a: 1,
+      yes: 'Right: spec-CP is an A-bar position.',
+      w: ['A-movement targets argument positions like spec-TP.', 'Head movement moves heads, not phrases.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

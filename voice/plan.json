@@ -1,0 +1,3907 @@
+{
+ "ch01": {
+  "number": 1,
+  "title": "Grammar",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 1. Grammar.",
+      "min": 0,
+      "say": "Chapter 1. Grammar."
+     },
+     {
+      "mark": "sub",
+      "text": "What a grammar is a model of, and how children acquire one.",
+      "min": 2.5,
+      "say": "What a grammar is a model of, and how children acquire one."
+     }
+    ]
+   },
+   {
+    "id": "two",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Two ways to study grammar.",
+      "min": 0,
+      "say": "Two ways to study grammar."
+     },
+     {
+      "mark": "p0",
+      "text": "Traditional grammar is taxonomic: it lists the phrase, clause and sentence types found in a language.",
+      "min": 1.4,
+      "say": "Traditional grammar is taxonomic: it lists the phrase, clause and sentence types found in a language."
+     },
+     {
+      "mark": "p1",
+      "text": "Chomsky takes a cognitive approach: a grammar models the internalised competence of a native speaker, the I-language.",
+      "min": 0,
+      "say": "Chomsky takes a cognitive approach: a grammar models the internalised competence of a native speaker, the I-language."
+     },
+     {
+      "mark": "p2",
+      "text": "The aim is a theory of Universal Grammar (UG): universal, explanatory and constrained.",
+      "min": 0,
+      "say": "The aim is a theory of Universal Grammar (UG): universal, explanatory and constrained."
+     },
+     {
+      "mark": "p3",
+      "text": "Grammars should be descriptively adequate yet minimally complex, and so learnable.",
+      "min": 0,
+      "say": "Grammars should be descriptively adequate yet minimally complex, and so learnable."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "On Chomsky’s cognitive approach, what does a grammar model?",
+      "min": 0,
+      "say": "On Chomsky's cognitive approach, what does a grammar model?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: The internalised grammatical competence of a native speaker.",
+      "min": 0,
+      "say": "Option one: The internalised grammatical competence of a native speaker."
+     },
+     {
+      "mark": null,
+      "text": "Option two: A list of the sentence types found in a language.",
+      "min": 0,
+      "say": "Option two: A list of the sentence types found in a language."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The spelling rules of a standard variety.",
+      "min": 0,
+      "say": "Option three: The spelling rules of a standard variety."
+     }
+    ]
+   },
+   {
+    "id": "acq",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "How children acquire grammar.",
+      "min": 0,
+      "say": "How children acquire grammar."
+     },
+     {
+      "mark": "p0",
+      "text": "For about a year and a half, a child’s speech shows little grammatical development.",
+      "min": 1.4,
+      "say": "For about a year and a half, a child's speech shows little grammatical development."
+     },
+     {
+      "mark": "p1",
+      "text": "Then, during the following year, most of the grammar of the language is acquired.",
+      "min": 0,
+      "say": "Then, during the following year, most of the grammar of the language is acquired."
+     },
+     {
+      "mark": "p2",
+      "text": "Innateness hypothesis: the course of acquisition is genetically predetermined by an innate language faculty.",
+      "min": 0,
+      "say": "Innateness hypothesis: the course of acquisition is genetically predetermined by an innate language faculty."
+     },
+     {
+      "mark": "p3",
+      "text": "That faculty incorporates UG: universal principles that determine how grammatical operations work.",
+      "min": 0,
+      "say": "That faculty incorporates UG: universal principles that determine how grammatical operations work."
+     }
+    ]
+   },
+   {
+    "id": "pp",
+    "kind": "compare",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Principles and parameters.",
+      "min": 0,
+      "say": "Principles and parameters."
+     },
+     {
+      "mark": "h0",
+      "text": "Principles.",
+      "min": 1.2,
+      "say": "Principles."
+     },
+     {
+      "mark": "r0_0",
+      "text": "Universal: part of UG.",
+      "min": 0,
+      "say": "Universal: part of UG."
+     },
+     {
+      "mark": "r0_1",
+      "text": "Example: syntactic operations are constrained by a Locality Principle.",
+      "min": 0,
+      "say": "Example: syntactic operations are constrained by a Locality Principle."
+     },
+     {
+      "mark": "h1",
+      "text": "Parameters.",
+      "min": 1.2,
+      "say": "Parameters."
+     },
+     {
+      "mark": "r1_0",
+      "text": "Vary across languages.",
+      "min": 0,
+      "say": "Vary across languages."
+     },
+     {
+      "mark": "r1_1",
+      "text": "Each has two alternative settings.",
+      "min": 0,
+      "say": "Each has two alternative settings."
+     },
+     {
+      "mark": "r1_2",
+      "text": "Wh-Parameter",
+      "min": 0,
+      "say": "W H Parameter"
+     },
+     {
+      "mark": "r1_3",
+      "text": "Null-Subject Parameter",
+      "min": 0,
+      "say": "Null-Subject Parameter"
+     },
+     {
+      "mark": "r1_4",
+      "text": "Head-Position Parameter",
+      "min": 0,
+      "say": "Head-Position Parameter"
+     }
+    ]
+   },
+   {
+    "id": "set",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Acquiring a grammar.",
+      "min": 0,
+      "say": "Acquiring a grammar."
+     },
+     {
+      "mark": "p0",
+      "text": "Acquisition has two tasks: lexical learning (a vocabulary) and parameter-setting.",
+      "min": 1.4,
+      "say": "Acquisition has two tasks: lexical learning (a vocabulary) and parameter-setting."
+     },
+     {
+      "mark": "p1",
+      "text": "Parameters are binary, so children should set them correctly from the onset of multiword speech.",
+      "min": 0,
+      "say": "Parameters are binary, so children should set them correctly from the onset of multiword speech."
+     },
+     {
+      "mark": "p2",
+      "text": "Evidence suggests English-speaking children set the Head-Position Parameter at head-first from their earliest multiword utterances.",
+      "min": 0,
+      "say": "Evidence suggests English-speaking children set the Head-Position Parameter at head-first from their earliest multiword utterances."
+     },
+     {
+      "mark": "p3",
+      "text": "Children use positive evidence: they hear specific structures, such as head-first, null-subject or wh-movement structures.",
+      "min": 0,
+      "say": "Children use positive evidence: they hear specific structures, such as head-first, null-subject or W H movement structures."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why do children’s earliest multiword utterances matter for parameter-setting?",
+      "min": 0,
+      "say": "Why do children's earliest multiword utterances matter for parameter-setting?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: They show that children memorise whole sentences.",
+      "min": 0,
+      "say": "Option one: They show that children memorise whole sentences."
+     },
+     {
+      "mark": null,
+      "text": "Option two: If parameters are binary, we expect correct settings from the start, and early English speech is head-first.",
+      "min": 0,
+      "say": "Option two: If parameters are binary, we expect correct settings from the start, and early English speech is head-first."
+     },
+     {
+      "mark": null,
+      "text": "Option three: They show that English has no parameters.",
+      "min": 0,
+      "say": "Option three: They show that English has no parameters."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "A grammar models the I-language, and the goal is a theory of Universal Grammar.",
+      "min": 1.0,
+      "say": "A grammar models the I-language, and the goal is a theory of Universal Grammar."
+     },
+     {
+      "mark": "w1",
+      "text": "Language is acquired fast because of an innate faculty containing universal principles.",
+      "min": 0,
+      "say": "Language is acquired fast because of an innate faculty containing universal principles."
+     },
+     {
+      "mark": "w2",
+      "text": "Grammars differ by binary parameters; children set them using positive evidence.",
+      "min": 0,
+      "say": "Grammars differ by binary parameters; children set them using positive evidence."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 1, Grammar. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 1, Grammar. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch02": {
+  "number": 2,
+  "title": "Words",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 2. Words.",
+      "min": 0,
+      "say": "Chapter 2. Words."
+     },
+     {
+      "mark": "sub",
+      "text": "Grammatical categories, functional categories and features.",
+      "min": 2.5,
+      "say": "Grammatical categories, functional categories and features."
+     }
+    ]
+   },
+   {
+    "id": "cat",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "How do we categorise a word?.",
+      "min": 0,
+      "say": "How do we categorise a word?."
+     },
+     {
+      "mark": "p0",
+      "text": "Semantic criteria have to be used with care.",
+      "min": 1.4,
+      "say": "Semantic criteria have to be used with care."
+     },
+     {
+      "mark": "p1",
+      "text": "Morphological criteria look at inflectional and derivational properties.",
+      "min": 0,
+      "say": "Morphological criteria look at inflectional and derivational properties."
+     },
+     {
+      "mark": "p2",
+      "text": "Syntactic criteria look at the positions a word can occupy in phrases and sentences.",
+      "min": 0,
+      "say": "Syntactic criteria look at the positions a word can occupy in phrases and sentences."
+     },
+     {
+      "mark": "p3",
+      "text": "Substitution is the test used in problematic cases.",
+      "min": 0,
+      "say": "Substitution is the test used in problematic cases."
+     }
+    ]
+   },
+   {
+    "id": "lf",
+    "kind": "compare",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Two kinds of category.",
+      "min": 0,
+      "say": "Two kinds of category."
+     },
+     {
+      "mark": "h0",
+      "text": "Lexical (substantive).",
+      "min": 1.2,
+      "say": "Lexical (substantive)."
+     },
+     {
+      "mark": "r0_0",
+      "text": "Members have substantive lexical content.",
+      "min": 0,
+      "say": "Members have substantive lexical content."
+     },
+     {
+      "mark": "r0_1",
+      "text": "For example nouns, verbs and adjectives.",
+      "min": 0,
+      "say": "For example nouns, verbs and adjectives."
+     },
+     {
+      "mark": "h1",
+      "text": "Functional.",
+      "min": 1.2,
+      "say": "Functional."
+     },
+     {
+      "mark": "r1_0",
+      "text": "Serve only to mark grammatical properties such as number, person and case.",
+      "min": 0,
+      "say": "Serve only to mark grammatical properties such as number, person and case."
+     },
+     {
+      "mark": "r1_1",
+      "text": "Determiners (D) and quantifiers (Q)",
+      "min": 0,
+      "say": "Determiners (D) and quantifiers (Q)"
+     },
+     {
+      "mark": "r1_2",
+      "text": "Pronouns",
+      "min": 0,
+      "say": "Pronouns"
+     },
+     {
+      "mark": "r1_3",
+      "text": "Auxiliaries and infinitival to (T)",
+      "min": 0,
+      "say": "Auxiliaries and infinitival to (T)"
+     },
+     {
+      "mark": "r1_4",
+      "text": "Complementisers (C)",
+      "min": 0,
+      "say": "Complementisers (C)"
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Which criteria tend to be more reliable than semantic ones for categorising words?",
+      "min": 0,
+      "say": "Which criteria tend to be more reliable than semantic ones for categorising words?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Word length and spelling.",
+      "min": 0,
+      "say": "Option one: Word length and spelling."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Morphological and syntactic criteria.",
+      "min": 0,
+      "say": "Option two: Morphological and syntactic criteria."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The order of sounds in the word.",
+      "min": 0,
+      "say": "Option three: The order of sounds in the word."
+     }
+    ]
+   },
+   {
+    "id": "dq",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Determiners, quantifiers and pronouns.",
+      "min": 0,
+      "say": "Determiners, quantifiers and pronouns."
+     },
+     {
+      "mark": "p0",
+      "text": "D and Q differ from adjectives: they precede (not follow) adjectives, cannot be stacked, and restrict what they can modify (a takes a singular count nominal).",
+      "min": 1.4,
+      "say": "D and Q differ from adjectives: they precede (not follow) adjectives, cannot be stacked, and restrict what they can modify (a takes a singular count nominal)."
+     },
+     {
+      "mark": "p1",
+      "text": "English has at least three kinds of pronoun: N-pronouns like one, Q-pronouns like several, D-pronouns like this.",
+      "min": 0,
+      "say": "English has at least three kinds of pronoun: N pronouns like one, Q pronouns like several, D pronouns like this."
+     },
+     {
+      "mark": "p2",
+      "text": "Personal pronouns like he are also treated as D-pronouns, though not without problems.",
+      "min": 0,
+      "say": "Personal pronouns like he are also treated as D pronouns, though not without problems."
+     }
+    ]
+   },
+   {
+    "id": "aux",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Auxiliaries, infinitival to and complementisers.",
+      "min": 0,
+      "say": "Auxiliaries, infinitival to and complementisers."
+     },
+     {
+      "mark": "p0",
+      "text": "Auxiliaries are the functional counterparts of verbs: they encode tense, mood, voice and aspect rather than a specific action.",
+      "min": 1.4,
+      "say": "Auxiliaries are the functional counterparts of verbs: they encode tense, mood, voice and aspect rather than a specific action."
+     },
+     {
+      "mark": "p1",
+      "text": "Unlike lexical verbs, auxiliaries undergo inversion.",
+      "min": 0,
+      "say": "Unlike lexical verbs, auxiliaries undergo inversion."
+     },
+     {
+      "mark": "p2",
+      "text": "Infinitival to differs from prepositional to: it patterns with finite auxiliaries, e.g. both allow ellipsis of their complement.",
+      "min": 0,
+      "say": "Infinitival to differs from prepositional to: it patterns with finite auxiliaries, for example both allow ellipsis of their complement."
+     },
+     {
+      "mark": "p3",
+      "text": "Finite auxiliaries and infinitival to are exponents of T: will marks finite tense, to non-finite tense.",
+      "min": 0,
+      "say": "Finite auxiliaries and infinitival to are exponents of T: will marks finite tense, to non-finite tense."
+     },
+     {
+      "mark": "p4",
+      "text": "Complementisers (that, if, for) are C: they mark the force of a complement clause.",
+      "min": 0,
+      "say": "Complementisers (that, if, for) are C: they mark the force of a complement clause."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Finite auxiliaries and infinitival to are exponents of which category?",
+      "min": 0,
+      "say": "Finite auxiliaries and infinitival to are exponents of which category?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: C (complementiser).",
+      "min": 0,
+      "say": "Option one: C (complementiser)."
+     },
+     {
+      "mark": null,
+      "text": "Option two: D (determiner).",
+      "min": 0,
+      "say": "Option two: D (determiner)."
+     },
+     {
+      "mark": null,
+      "text": "Option three: T (tense).",
+      "min": 0,
+      "say": "Option three: T (tense)."
+     }
+    ]
+   },
+   {
+    "id": "feat",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Categories and features.",
+      "min": 0,
+      "say": "Categories and features."
+     },
+     {
+      "mark": "p0",
+      "text": "A category label describes only some of a word’s grammatical properties.",
+      "min": 1.4,
+      "say": "A category label describes only some of a word's grammatical properties."
+     },
+     {
+      "mark": "p1",
+      "text": "A fuller description needs grammatical features.",
+      "min": 0,
+      "say": "A fuller description needs grammatical features."
+     },
+     {
+      "mark": "p2",
+      "text": "Chomsky’s claim: even categorial properties can be described as features, so all grammatical properties of words are sets of features.",
+      "min": 0,
+      "say": "Chomsky's claim: even categorial properties can be described as features, so all grammatical properties of words are sets of features."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Words are categorised mainly by morphological and syntactic criteria, with substitution as a test.",
+      "min": 1.0,
+      "say": "Words are categorised mainly by morphological and syntactic criteria, with substitution as a test."
+     },
+     {
+      "mark": "w1",
+      "text": "Functional categories include D, Q, pronouns, auxiliaries and to (T), and complementisers (C).",
+      "min": 0,
+      "say": "Functional categories include D, Q, pronouns, auxiliaries and to (T), and complementisers (C)."
+     },
+     {
+      "mark": "w2",
+      "text": "All grammatical properties of a word can be seen as a set of features.",
+      "min": 0,
+      "say": "All grammatical properties of a word can be seen as a set of features."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 2, Words. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 2, Words. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch03": {
+  "number": 3,
+  "title": "Structure",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 3. Structure.",
+      "min": 0,
+      "say": "Chapter 3. Structure."
+     },
+     {
+      "mark": "sub",
+      "text": "How words are merged into phrases and sentences.",
+      "min": 2.5,
+      "say": "How words are merged into phrases and sentences."
+     }
+    ]
+   },
+   {
+    "id": "merge",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Building structure by Merge.",
+      "min": 0,
+      "say": "Building structure by Merge."
+     },
+     {
+      "mark": "p0",
+      "text": "Complex phrases are built by successive binary merger: each Merge combines two constituents into a larger one.",
+      "min": 1.4,
+      "say": "Complex phrases are built by successive binary merger: each Merge combines two constituents into a larger one."
+     },
+     {
+      "mark": "p1",
+      "text": "A finite tense auxiliary merges with a verbal complement to form an intermediate T-bar.",
+      "min": 0,
+      "say": "A finite tense auxiliary merges with a verbal complement to form an intermediate T bar."
+     },
+     {
+      "mark": "p2",
+      "text": "The T-bar merges with a subject to form TP.",
+      "min": 0,
+      "say": "The T bar merges with a subject to form T P."
+     },
+     {
+      "mark": "p3",
+      "text": "A finite T has an [epp] feature: it requires a subject.",
+      "min": 0,
+      "say": "A finite T has an E P P feature: it requires a subject."
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Build a clause.",
+      "min": 0,
+      "say": "Build a clause."
+     },
+     {
+      "mark": "s0",
+      "text": "Merge the auxiliary may with the verb rain.",
+      "min": 3.0,
+      "say": "Merge the auxiliary may with the verb rain."
+     },
+     {
+      "mark": "s1",
+      "text": "The result is an intermediate projection: the T-bar may rain.",
+      "min": 0,
+      "say": "The result is an intermediate projection: the T bar may rain."
+     },
+     {
+      "mark": "s2",
+      "text": "Merge the T-bar with the subject it to form the TP It may rain.",
+      "min": 0,
+      "say": "Merge the T bar with the subject it to form the T P It may rain."
+     },
+     {
+      "mark": "s3",
+      "text": "Finite T has an [epp] feature, which is why the TP needs a subject.",
+      "min": 0,
+      "say": "Finite T has an E P P feature, which is why the T P needs a subject."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "How is the clause It may rain built?",
+      "min": 0,
+      "say": "How is the clause It may rain built?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Merge it with may, then add rain.",
+      "min": 0,
+      "say": "Option one: Merge it with may, then add rain."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Merge may with rain to form a T-bar, then merge the T-bar with it.",
+      "min": 0,
+      "say": "Option two: Merge may with rain to form a T bar, then merge the T bar with it."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Merge it with rain, then add may as a specifier.",
+      "min": 0,
+      "say": "Option three: Merge it with rain, then add may as a specifier."
+     }
+    ]
+   },
+   {
+    "id": "t2",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Complementisers.",
+      "min": 0,
+      "say": "Complementisers."
+     },
+     {
+      "mark": "s0",
+      "text": "A clause introduced by a complementiser is a CP.",
+      "min": 3.0,
+      "say": "A clause introduced by a complementiser is a C P."
+     },
+     {
+      "mark": "s1",
+      "text": "C merges with a TP complement.",
+      "min": 0,
+      "say": "C merges with a T P complement."
+     },
+     {
+      "mark": "s2",
+      "text": "Every node is binary: at most two daughters.",
+      "min": 0,
+      "say": "Every node is binary: at most two daughters."
+     }
+    ]
+   },
+   {
+    "id": "t3",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Specifiers.",
+      "min": 0,
+      "say": "Specifiers."
+     },
+     {
+      "mark": "s0",
+      "text": "The head on merges with its complement the nose: the intermediate P-bar.",
+      "min": 3.0,
+      "say": "The head on merges with its complement the nose: the intermediate P bar."
+     },
+     {
+      "mark": "s1",
+      "text": "The P-bar merges with a preceding specifier, right, giving the PP.",
+      "min": 0,
+      "say": "The P bar merges with a preceding specifier, right, giving the P P."
+     },
+     {
+      "mark": "s2",
+      "text": "A TP like he has resigned has the same shape: T-bar plus specifier.",
+      "min": 0,
+      "say": "A T P like he has resigned has the same shape: T bar plus specifier."
+     }
+    ]
+   },
+   {
+    "id": "test",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Testing for constituents.",
+      "min": 0,
+      "say": "Testing for constituents."
+     },
+     {
+      "mark": "p0",
+      "text": "Coordination, substitution and preposing are tests for constituent structure.",
+      "min": 1.4,
+      "say": "Coordination, substitution and preposing are tests for constituent structure."
+     },
+     {
+      "mark": "p1",
+      "text": "Items with little or no substantive lexical content generally cannot be preposed.",
+      "min": 0,
+      "say": "Items with little or no substantive lexical content generally cannot be preposed."
+     },
+     {
+      "mark": "p2",
+      "text": "Functional Head Constraint: the complement of a certain type of functional head (e.g. a determiner or complementiser) cannot be moved on its own.",
+      "min": 0,
+      "say": "Functional Head Constraint: the complement of a certain type of functional head (for example a determiner or complementiser) cannot be moved on its own."
+     },
+     {
+      "mark": "p3",
+      "text": "A maximal projection is the largest expression headed by a given word in a given structure.",
+      "min": 0,
+      "say": "A maximal projection is the largest expression headed by a given word in a given structure."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the Functional Head Constraint bar?",
+      "min": 0,
+      "say": "What does the Functional Head Constraint bar?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Moving the complement of a functional head such as D or C on its own.",
+      "min": 0,
+      "say": "Option one: Moving the complement of a functional head such as D or C on its own."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Merging a head with a specifier.",
+      "min": 0,
+      "say": "Option two: Merging a head with a specifier."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Coordinating two TPs.",
+      "min": 0,
+      "say": "Option three: Coordinating two T Ps."
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Relations between constituents.",
+      "min": 0,
+      "say": "Relations between constituents."
+     },
+     {
+      "mark": "p0",
+      "text": "c-command plays a central role in syntax, for example in anaphor binding.",
+      "min": 1.4,
+      "say": "see command plays a central role in syntax, for example in anaphor binding."
+     },
+     {
+      "mark": "p1",
+      "text": "Traditional category and projection-level labels are potentially redundant.",
+      "min": 0,
+      "say": "Traditional category and projection-level labels are potentially redundant."
+     },
+     {
+      "mark": "p2",
+      "text": "Chomsky has been seeking a theory of bare phrase structure.",
+      "min": 0,
+      "say": "Chomsky has been seeking a theory of bare phrase structure."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Phrases and clauses are built by binary Merge: head + complement gives an intermediate projection, + specifier gives an extended one.",
+      "min": 1.0,
+      "say": "Phrases and clauses are built by binary Merge: head plus complement gives an intermediate projection, plus specifier gives an extended one."
+     },
+     {
+      "mark": "w1",
+      "text": "Finite T has an [epp] feature requiring a subject; C + TP gives CP.",
+      "min": 0,
+      "say": "Finite T has an E P P feature requiring a subject; C plus T P gives C P."
+     },
+     {
+      "mark": "w2",
+      "text": "Constituents are tested by coordination, substitution and preposing.",
+      "min": 0,
+      "say": "Constituents are tested by coordination, substitution and preposing."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 3, Structure. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 3, Structure. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch04": {
+  "number": 4,
+  "title": "Null constituents",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 4. Null constituents.",
+      "min": 0,
+      "say": "Chapter 4. Null constituents."
+     },
+     {
+      "mark": "sub",
+      "text": "Silent items with real grammatical properties.",
+      "min": 2.5,
+      "say": "Silent items with real grammatical properties."
+     }
+    ]
+   },
+   {
+    "id": "subj",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Null subjects.",
+      "min": 0,
+      "say": "Null subjects."
+     },
+     {
+      "mark": "p0",
+      "text": "Null subjects come in finite, imperative, truncated and non-finite types.",
+      "min": 1.4,
+      "say": "Null subjects come in finite, imperative, truncated and non-finite types."
+     },
+     {
+      "mark": "p1",
+      "text": "Control infinitive clauses have a null PRO subject.",
+      "min": 0,
+      "say": "Control infinitive clauses have a null big pro subject."
+     },
+     {
+      "mark": "p2",
+      "text": "PRO can refer to an expression in a higher clause, to an entity in the discourse, or have arbitrary reference.",
+      "min": 0,
+      "say": "big pro can refer to an expression in a higher clause, to an entity in the discourse, or have arbitrary reference."
+     }
+    ]
+   },
+   {
+    "id": "nullt",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Null tense.",
+      "min": 0,
+      "say": "Null tense."
+     },
+     {
+      "mark": "p0",
+      "text": "Elliptical clauses are TPs headed by a null (ellipsed) auxiliary.",
+      "min": 1.4,
+      "say": "Elliptical clauses are T Ps headed by a null (ellipsed) auxiliary."
+     },
+     {
+      "mark": null,
+      "text": "For example: He could have helped her or [she have helped him].",
+      "min": 0,
+      "say": "For example: He could have helped her or she have helped him."
+     },
+     {
+      "mark": "p1",
+      "text": "Auxiliariless finite clauses have a TP headed by an abstract tense affix, lowered onto the verb by Affix Hopping in the PF component.",
+      "min": 0,
+      "say": "Auxiliariless finite clauses have a T P headed by an abstract tense affix, lowered onto the verb by Affix Hopping in the P F component."
+     },
+     {
+      "mark": null,
+      "text": "For example: He enjoys syntax.",
+      "min": 0,
+      "say": "For example: He enjoys syntax."
+     },
+     {
+      "mark": "p2",
+      "text": "Bare infinitive clauses are TPs headed by a null variant of infinitival to.",
+      "min": 0,
+      "say": "Bare infinitive clauses are T Ps headed by a null variant of infinitival to."
+     },
+     {
+      "mark": null,
+      "text": "For example: I have never known [him tell a lie].",
+      "min": 0,
+      "say": "For example: I have never known him tell a lie."
+     },
+     {
+      "mark": "p3",
+      "text": "So every finite and infinitive clause contains a TP headed by an overt or null T.",
+      "min": 0,
+      "say": "So every finite and infinitive clause contains a T P headed by an overt or null T."
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Affix Hopping.",
+      "min": 0,
+      "say": "Affix Hopping."
+     },
+     {
+      "mark": "s0",
+      "text": "The clause has a TP headed by an abstract tense affix, Tns.",
+      "min": 3.0,
+      "say": "The clause has a T P headed by an abstract tense affix, Tense."
+     },
+     {
+      "mark": "s1",
+      "text": "In the PF component the unattached affix lowers onto the closest head below it, the verb.",
+      "min": 0,
+      "say": "In the P F component the unattached affix lowers onto the closest head below it, the verb."
+     },
+     {
+      "mark": "s2",
+      "text": "Result: enjoys. (VP simplified here.)",
+      "min": 0,
+      "say": "Result: enjoys. (V P simplified here.)"
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "In He enjoys syntax, what happens to the abstract tense affix?",
+      "min": 0,
+      "say": "In He enjoys syntax, what happens to the abstract tense affix?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It raises to C.",
+      "min": 0,
+      "say": "Option one: It raises to C."
+     },
+     {
+      "mark": null,
+      "text": "Option two: It lowers onto the verb in the PF component.",
+      "min": 0,
+      "say": "Option two: It lowers onto the verb in the P F component."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It is deleted without a trace.",
+      "min": 0,
+      "say": "Option three: It is deleted without a trace."
+     }
+    ]
+   },
+   {
+    "id": "nullc",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Null complementisers.",
+      "min": 0,
+      "say": "Null complementisers."
+     },
+     {
+      "mark": "p0",
+      "text": "All finite clauses are CPs; those with no overt complementiser have a null C encoding clause force.",
+      "min": 1.4,
+      "say": "All finite clauses are C Ps; those with no overt complementiser have a null C encoding clause force."
+     },
+     {
+      "mark": "p1",
+      "text": "Infinitive complements of want-class verbs, and control infinitives, are also CPs.",
+      "min": 0,
+      "say": "Infinitive complements of want-class verbs, and control infinitives, are also C Ps."
+     },
+     {
+      "mark": "p2",
+      "text": "So all canonical clauses are CPs.",
+      "min": 0,
+      "say": "So all canonical clauses are C Ps."
+     },
+     {
+      "mark": "p3",
+      "text": "ECM clauses like I believe [him to be innocent] are defective: TPs, not CPs.",
+      "min": 0,
+      "say": "E C M clauses like I believe him to be innocent are defective: T Ps, not C Ps."
+     }
+    ]
+   },
+   {
+    "id": "cmp",
+    "kind": "compare",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Canonical versus defective clauses.",
+      "min": 0,
+      "say": "Canonical versus defective clauses."
+     },
+     {
+      "mark": "h0",
+      "text": "CP clauses.",
+      "min": 1.2,
+      "say": "C P clauses."
+     },
+     {
+      "mark": "r0_0",
+      "text": "Finite clauses, with an overt or null C.",
+      "min": 0,
+      "say": "Finite clauses, with an overt or null C."
+     },
+     {
+      "mark": "r0_1",
+      "text": "Control infinitives (null C).",
+      "min": 0,
+      "say": "Control infinitives (null C)."
+     },
+     {
+      "mark": "r0_2",
+      "text": "Infinitive complements of want-class verbs.",
+      "min": 0,
+      "say": "Infinitive complements of want-class verbs."
+     },
+     {
+      "mark": "h1",
+      "text": "TP clauses.",
+      "min": 1.2,
+      "say": "T P clauses."
+     },
+     {
+      "mark": "r1_0",
+      "text": "ECM clauses with an accusative subject.",
+      "min": 0,
+      "say": "E C M clauses with an accusative subject."
+     },
+     {
+      "mark": "r1_1",
+      "text": "No extended projection into CP.",
+      "min": 0,
+      "say": "No extended projection into C P."
+     },
+     {
+      "mark": "r1_2",
+      "text": "I believe [him to be innocent]",
+      "min": 0,
+      "say": "I believe him to be innocent"
+     }
+    ]
+   },
+   {
+    "id": "case",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Case properties of subjects.",
+      "min": 0,
+      "say": "Case properties of subjects."
+     },
+     {
+      "mark": "p0",
+      "text": "A transitive head assigns accusative case to a nominal it c-commands.",
+      "min": 1.4,
+      "say": "A transitive head assigns accusative case to a nominal it see commands."
+     },
+     {
+      "mark": "p1",
+      "text": "An intransitive finite complementiser assigns nominative case to a nominal it c-commands.",
+      "min": 0,
+      "say": "An intransitive finite complementiser assigns nominative case to a nominal it see commands."
+     },
+     {
+      "mark": "p2",
+      "text": "A null intransitive non-finite complementiser assigns null case to a pronoun it c-commands.",
+      "min": 0,
+      "say": "A null intransitive non-finite complementiser assigns null case to a pronoun it see commands."
+     },
+     {
+      "mark": "p3",
+      "text": "Earliness Principle: a nominal is case-marked by the closest case-assigner that c-commands it.",
+      "min": 0,
+      "say": "Earliness Principle: a nominal is case-marked by the closest case-assigner that see commands it."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "In this chapter’s analysis, what assigns nominative case?",
+      "min": 0,
+      "say": "In this chapter's analysis, what assigns nominative case?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: A transitive verb.",
+      "min": 0,
+      "say": "Option one: A transitive verb."
+     },
+     {
+      "mark": null,
+      "text": "Option two: A null non-finite complementiser.",
+      "min": 0,
+      "say": "Option two: A null non-finite complementiser."
+     },
+     {
+      "mark": null,
+      "text": "Option three: An intransitive finite complementiser.",
+      "min": 0,
+      "say": "Option three: An intransitive finite complementiser."
+     }
+    ]
+   },
+   {
+    "id": "t2",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Null determiners.",
+      "min": 0,
+      "say": "Null determiners."
+     },
+     {
+      "mark": "s0",
+      "text": "Bare nominal arguments like Italians in Italians love opera are DPs.",
+      "min": 3.0,
+      "say": "Bare nominal arguments like Italians in Italians love opera are D Ps."
+     },
+     {
+      "mark": "s1",
+      "text": "They are headed by a null determiner.",
+      "min": 0,
+      "say": "They are headed by a null determiner."
+     },
+     {
+      "mark": "s2",
+      "text": "It is third person, selects a singular mass or plural count noun, and has a generic or partitive meaning.",
+      "min": 0,
+      "say": "It is third person, selects a singular mass or plural count noun, and has a generic or partitive meaning."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Null constituents have no sound but real grammatical and semantic properties.",
+      "min": 1.0,
+      "say": "Null constituents have no sound but real grammatical and semantic properties."
+     },
+     {
+      "mark": "w1",
+      "text": "Every finite and infinitive clause has a TP headed by an overt or null T; canonical clauses are CPs, while ECM clauses are TPs.",
+      "min": 0,
+      "say": "Every finite and infinitive clause has a T P headed by an overt or null T; canonical clauses are C Ps, while E C M clauses are T Ps."
+     },
+     {
+      "mark": "w2",
+      "text": "Case is assigned by the closest c-commanding assigner; bare nominals have a null determiner.",
+      "min": 0,
+      "say": "Case is assigned by the closest see commanding assigner; bare nominals have a null determiner."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 4, Null constituents. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 4, Null constituents. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch05": {
+  "number": 5,
+  "title": "Head movement",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 5. Head movement.",
+      "min": 0,
+      "say": "Chapter 5. Head movement."
+     },
+     {
+      "mark": "sub",
+      "text": "How heads move to higher heads.",
+      "min": 2.5,
+      "say": "How heads move to higher heads."
+     }
+    ]
+   },
+   {
+    "id": "tc",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Auxiliary inversion is T-to-C movement.",
+      "min": 0,
+      "say": "Auxiliary inversion is T to C movement."
+     },
+     {
+      "mark": "p0",
+      "text": "In questions, an auxiliary moves from T of TP into C of CP.",
+      "min": 1.4,
+      "say": "In questions, an auxiliary moves from T of T P into C of C P."
+     },
+     {
+      "mark": "p1",
+      "text": "C is strong: perhaps it contains a null question particle Q, which is affixal and carries a strong tense feature.",
+      "min": 0,
+      "say": "C is strong: perhaps it contains a null question particle Q, which is affixal and carries a strong tense feature."
+     },
+     {
+      "mark": "p2",
+      "text": "Movement is copying plus deletion: a copy of the auxiliary merges with Q in C, then the original in T is deleted.",
+      "min": 0,
+      "say": "Movement is copying plus deletion: a copy of the auxiliary merges with Q in C, then the original in T is deleted."
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Auxiliary inversion.",
+      "min": 0,
+      "say": "Auxiliary inversion."
+     },
+     {
+      "mark": "s0",
+      "text": "The auxiliary can is first merged in T.",
+      "min": 3.0,
+      "say": "The auxiliary can is first merged in T."
+     },
+     {
+      "mark": "s1",
+      "text": "Main-clause C is strong, so it attracts the auxiliary.",
+      "min": 0,
+      "say": "Main-clause C is strong, so it attracts the auxiliary."
+     },
+     {
+      "mark": "s2",
+      "text": "A copy of can merges with Q in C; the original in T is deleted.",
+      "min": 0,
+      "say": "A copy of can merges with Q in C; the original in T is deleted."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why does an auxiliary move to C in a main-clause question?",
+      "min": 0,
+      "say": "Why does an auxiliary move to C in a main-clause question?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: T is empty and must be filled.",
+      "min": 0,
+      "say": "Option one: T is empty and must be filled."
+     },
+     {
+      "mark": null,
+      "text": "Option two: C is strong and attracts the auxiliary in T.",
+      "min": 0,
+      "say": "Option two: C is strong and attracts the auxiliary in T."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The subject needs case from C.",
+      "min": 0,
+      "say": "Option three: The subject needs case from C."
+     }
+    ]
+   },
+   {
+    "id": "vt",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "V-to-T movement.",
+      "min": 0,
+      "say": "V to T movement."
+     },
+     {
+      "mark": "p0",
+      "text": "In Elizabethan English main verbs could raise to T.",
+      "min": 1.4,
+      "say": "In Elizabethan English main verbs could raise to T."
+     },
+     {
+      "mark": null,
+      "text": "For example: I care not for her.",
+      "min": 0,
+      "say": "For example: I care not for her."
+     },
+     {
+      "mark": "p1",
+      "text": "In present-day English, a Tns affix in T lowers onto the main verb by Affix Hopping.",
+      "min": 0,
+      "say": "In present-day English, a Tense affix in T lowers onto the main verb by Affix Hopping."
+     },
+     {
+      "mark": "p2",
+      "text": "The conjecture: T is strong in languages with rich subject–verb agreement and weak with poor agreement.",
+      "min": 0,
+      "say": "The conjecture: T is strong in languages with rich subject verb agreement and weak with poor agreement."
+     },
+     {
+      "mark": "p3",
+      "text": "Present-day English keeps a last vestige: be, have and narrow-scope modals raise to T.",
+      "min": 0,
+      "say": "Present-day English keeps a last vestige: be, have and narrow-scope modals raise to T."
+     }
+    ]
+   },
+   {
+    "id": "hmc",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "The Head Movement Constraint.",
+      "min": 0,
+      "say": "The Head Movement Constraint."
+     },
+     {
+      "mark": "p0",
+      "text": "T-to-C and V-to-T are two reflexes of one Head Movement operation.",
+      "min": 1.4,
+      "say": "T to C and V to T are two reflexes of one Head Movement operation."
+     },
+     {
+      "mark": "p1",
+      "text": "The Head Movement Constraint: a head can only move to the next highest head, so movement is stepwise (successive cyclic).",
+      "min": 0,
+      "say": "The Head Movement Constraint: a head can only move to the next highest head, so movement is stepwise (successive cyclic)."
+     },
+     {
+      "mark": "p2",
+      "text": "Finite T in present-day English can attract an auxiliary, but not a main verb.",
+      "min": 0,
+      "say": "Finite T in present-day English can attract an auxiliary, but not a main verb."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the Head Movement Constraint require?",
+      "min": 0,
+      "say": "What does the Head Movement Constraint require?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Heads may skip any intervening head.",
+      "min": 0,
+      "say": "Option one: Heads may skip any intervening head."
+     },
+     {
+      "mark": null,
+      "text": "Option two: A head moves only to the next highest head, stepwise.",
+      "min": 0,
+      "say": "Option two: A head moves only to the next highest head, stepwise."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Heads move only to specifier positions.",
+      "min": 0,
+      "say": "Option three: Heads move only to specifier positions."
+     }
+    ]
+   },
+   {
+    "id": "neg",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Negation and do-support.",
+      "min": 0,
+      "say": "Negation and do-support."
+     },
+     {
+      "mark": "p0",
+      "text": "Not is analysed as the specifier of a NegP, headed by ne in Chaucerian English and null in present-day English.",
+      "min": 1.4,
+      "say": "Not is analysed as the specifier of a NegP, headed by ne in Chaucerian English and null in present-day English."
+     },
+     {
+      "mark": "p1",
+      "text": "Shakespearean He heard not that involves the verb moving V to NEG to T.",
+      "min": 0,
+      "say": "Shakespearean He heard not that involves the verb moving V to NEG to T."
+     },
+     {
+      "mark": "p2",
+      "text": "The syntax hands a finished structure to PF. An unattached Tns affix lowers onto an overt verb below it (Affix Hopping).",
+      "min": 0,
+      "say": "The syntax hands a finished structure to P F. An unattached Tense affix lowers onto an overt verb below it (Affix Hopping)."
+     },
+     {
+      "mark": "p3",
+      "text": "If there is no such verb, dummy do is attached to the affix: do-Support.",
+      "min": 0,
+      "say": "If there is no such verb, dummy do is attached to the affix: do-Support."
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "When an unattached Tns affix has no overt verb to lower onto, what happens in PF?",
+      "min": 0,
+      "say": "When an unattached Tense affix has no overt verb to lower onto, what happens in P F?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: The tense is deleted.",
+      "min": 0,
+      "say": "Option one: The tense is deleted."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Dummy do is attached to the affix.",
+      "min": 0,
+      "say": "Option two: Dummy do is attached to the affix."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The subject moves to C.",
+      "min": 0,
+      "say": "Option three: The subject moves to C."
+     }
+    ]
+   },
+   {
+    "id": "nom",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Head movement in nominals.",
+      "min": 0,
+      "say": "Head movement in nominals."
+     },
+     {
+      "mark": "p0",
+      "text": "Italian nouns raise to a Num(ber) head between D and N.",
+      "min": 1.4,
+      "say": "Italian nouns raise to a Num(ber) head between D and N."
+     },
+     {
+      "mark": null,
+      "text": "For example: la grande invasione italiana dell’Albania.",
+      "min": 0,
+      "say": "For example: la grande invasione italiana dell'Albania."
+     },
+     {
+      "mark": "p1",
+      "text": "In some languages nouns raise still further, to attach to D.",
+      "min": 0,
+      "say": "In some languages nouns raise still further, to attach to D."
+     },
+     {
+      "mark": null,
+      "text": "For example: Norwegian: bøkene hans, ‘books.the his’.",
+      "min": 0,
+      "say": "For example: Norwegian: bnullkene hans, 'books.the his'."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Auxiliary inversion is T-to-C movement, driven by a strong C.",
+      "min": 1.0,
+      "say": "Auxiliary inversion is T to C movement, driven by a strong C."
+     },
+     {
+      "mark": "w1",
+      "text": "Verbs used to raise to T in Elizabethan English; today only auxiliaries do, and main verbs get tense by Affix Hopping or do-Support.",
+      "min": 0,
+      "say": "Verbs used to raise to T in Elizabethan English; today only auxiliaries do, and main verbs get tense by Affix Hopping or do-Support."
+     },
+     {
+      "mark": "w2",
+      "text": "Head movement is local (Head Movement Constraint) and also applies in nominals.",
+      "min": 0,
+      "say": "Head movement is local (Head Movement Constraint) and also applies in nominals."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 5, Head movement. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 5, Head movement. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch06": {
+  "number": 6,
+  "title": "Wh-movement",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 6. Wh-movement.",
+      "min": 0,
+      "say": "Chapter 6. W H movement."
+     },
+     {
+      "mark": "sub",
+      "text": "Questions, exclamatives and relatives: movement to spec-CP.",
+      "min": 2.5,
+      "say": "Questions, exclamatives and relatives: movement to spec C P."
+     }
+    ]
+   },
+   {
+    "id": "q",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Main-clause wh-questions.",
+      "min": 0,
+      "say": "Main-clause W H questions."
+     },
+     {
+      "mark": "p0",
+      "text": "They are CPs headed by a C that attracts a tensed auxiliary (head movement) and a wh-expression into spec-CP (wh-movement).",
+      "min": 1.4,
+      "say": "They are C Ps headed by a C that attracts a tensed auxiliary (head movement) and a W H expression into spec C P (W H movement)."
+     },
+     {
+      "mark": "p1",
+      "text": "A moved wh-expression leaves a null copy at its extraction site; earlier work called it a trace.",
+      "min": 0,
+      "say": "A moved W H expression leaves a null copy at its extraction site; earlier work called it a trace."
+     },
+     {
+      "mark": "p2",
+      "text": "Evidence for copies: wanna-contraction, preposition-copying, wh-copying, split spellout and operator–variable binding.",
+      "min": 0,
+      "say": "Evidence for copies: wanna-contraction, preposition-copying, W H copying, split spellout and operator variable binding."
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "A wh-question.",
+      "min": 0,
+      "say": "A W H question."
+     },
+     {
+      "mark": "s0",
+      "text": "Say merges with what as its object.",
+      "min": 3.0,
+      "say": "Say merges with what as its object."
+     },
+     {
+      "mark": "s1",
+      "text": "C carries [wh], [epp] and [tns] features.",
+      "min": 0,
+      "say": "C carries W H, E P P and tense features."
+     },
+     {
+      "mark": "s2",
+      "text": "The [tns] feature attracts the auxiliary: did moves from T to C.",
+      "min": 0,
+      "say": "The tense feature attracts the auxiliary: did moves from T to C."
+     },
+     {
+      "mark": "s3",
+      "text": "The [wh, epp] features attract what to spec-CP, leaving a copy.",
+      "min": 0,
+      "say": "The W H and E P P features attract what to spec C P, leaving a copy."
+     }
+    ]
+   },
+   {
+    "id": "attr",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Why C attracts what it does.",
+      "min": 0,
+      "say": "Why C attracts what it does."
+     },
+     {
+      "mark": "p0",
+      "text": "C carries [wh] and [epp] features: it attracts a wh-expression it c-commands to move to spec-CP.",
+      "min": 1.4,
+      "say": "C carries W H and E P P features: it attracts a W H expression it see commands to move to spec C P."
+     },
+     {
+      "mark": "p1",
+      "text": "Attract Closest Principle: in multiple wh-questions, C attracts the closest wh-expression it c-commands.",
+      "min": 0,
+      "say": "Attract Closest Principle: in multiple W H questions, C attracts the closest W H expression it see commands."
+     },
+     {
+      "mark": "p2",
+      "text": "Main-clause C also has a [tns] feature, which attracts T rather than TP.",
+      "min": 0,
+      "say": "Main-clause C also has a tense feature, which attracts T rather than T P."
+     },
+     {
+      "mark": "p3",
+      "text": "Constituent Structure Constraint: only a head can occupy a head position, and only a maximal projection a specifier position.",
+      "min": 0,
+      "say": "Constituent Structure Constraint: only a head can occupy a head position, and only a maximal projection a specifier position."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "In a multiple wh-question, which wh-expression does C attract?",
+      "min": 0,
+      "say": "In a multiple W H question, which W H expression does C attract?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: The one furthest away.",
+      "min": 0,
+      "say": "Option one: The one furthest away."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Both at once.",
+      "min": 0,
+      "say": "Option two: Both at once."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The closest one it c-commands.",
+      "min": 0,
+      "say": "Option three: The closest one it see commands."
+     }
+    ]
+   },
+   {
+    "id": "other",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Other wh-structures.",
+      "min": 0,
+      "say": "Other W H structures."
+     },
+     {
+      "mark": "p0",
+      "text": "Wh-subject questions (Who called the police?) have no auxiliary inversion.",
+      "min": 1.4,
+      "say": "W H subject questions (Who called the police?) have no auxiliary inversion."
+     },
+     {
+      "mark": "p1",
+      "text": "Pied-piping: in formal English a preposition travels along with the wh-expression.",
+      "min": 0,
+      "say": "Pied-piping: in formal English a preposition travels along with the W H expression."
+     },
+     {
+      "mark": "p2",
+      "text": "Yes–no questions contain a null question operator, a null counterpart of whether, in spec-CP.",
+      "min": 0,
+      "say": "Yes no questions contain a null question operator, a null counterpart of whether, in spec C P."
+     },
+     {
+      "mark": "p3",
+      "text": "Exclamatives are CPs whose C has [wh, epp] but no [tns]: wh-movement without auxiliary inversion.",
+      "min": 0,
+      "say": "Exclamatives are C Ps whose C has W H and E P P but no tense: W H movement without auxiliary inversion."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why do exclamatives show wh-movement without auxiliary inversion?",
+      "min": 0,
+      "say": "Why do exclamatives show W H movement without auxiliary inversion?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: C has [tns] but no [wh] feature.",
+      "min": 0,
+      "say": "Option one: C has tense but no W H feature."
+     },
+     {
+      "mark": null,
+      "text": "Option two: C has [wh, epp] but no [tns] feature.",
+      "min": 0,
+      "say": "Option two: C has W H and E P P but no tense feature."
+     },
+     {
+      "mark": null,
+      "text": "Option three: They have no CP.",
+      "min": 0,
+      "say": "Option three: They have no C P."
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Relative clauses.",
+      "min": 0,
+      "say": "Relative clauses."
+     },
+     {
+      "mark": "p0",
+      "text": "Relatives involve movement of a wh-expression containing a relative pronoun to spec-CP.",
+      "min": 1.4,
+      "say": "Relatives involve movement of a W H expression containing a relative pronoun to spec C P."
+     },
+     {
+      "mark": "p1",
+      "text": "The relative pronoun may receive a null spellout in spec-CP: optionally in finite clauses, obligatorily in infinitives.",
+      "min": 0,
+      "say": "The relative pronoun may receive a null spellout in spec C P: optionally in finite clauses, obligatorily in infinitives."
+     },
+     {
+      "mark": "p2",
+      "text": "That-relatives also move a wh-pronoun, with obligatory null spellout (Multiply Filled COMP Filter).",
+      "min": 0,
+      "say": "That-relatives also move a W H pronoun, with obligatory null spellout (Multiply Filled COMP Filter)."
+     },
+     {
+      "mark": "p3",
+      "text": "Interrogative, exclamative and relative wh-expressions all end up in an A-bar position.",
+      "min": 0,
+      "say": "Interrogative, exclamative and relative W H expressions all end up in an ay bar position."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Wh-questions combine T-to-C head movement with wh-movement to spec-CP, leaving copies.",
+      "min": 1.0,
+      "say": "W H questions combine T to C head movement with W H movement to spec C P, leaving copies."
+     },
+     {
+      "mark": "w1",
+      "text": "C’s features (wh, epp, tns) decide what moves, following the Attract Closest Principle.",
+      "min": 0,
+      "say": "C's features (W H, E P P, tense) decide what moves, following the Attract Closest Principle."
+     },
+     {
+      "mark": "w2",
+      "text": "Interrogatives, exclamatives and relatives all show A-bar movement to spec-CP.",
+      "min": 0,
+      "say": "Interrogatives, exclamatives and relatives all show ay bar movement to spec C P."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 6, Wh-movement. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 6, W H movement. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch07": {
+  "number": 7,
+  "title": "A-movement",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 7. A-movement.",
+      "min": 0,
+      "say": "Chapter 7. ay movement."
+     },
+     {
+      "mark": "sub",
+      "text": "Subjects, thematic roles, passives and raising.",
+      "min": 2.5,
+      "say": "Subjects, thematic roles, passives and raising."
+     }
+    ]
+   },
+   {
+    "id": "vpish",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Subjects start inside VP.",
+      "min": 0,
+      "say": "Subjects start inside V P."
+     },
+     {
+      "mark": "p0",
+      "text": "Belfast English suggests that subjects originate within VP.",
+      "min": 1.4,
+      "say": "Belfast English suggests that subjects originate within V P."
+     },
+     {
+      "mark": null,
+      "text": "For example: There should some students get distinctions.",
+      "min": 0,
+      "say": "For example: There should some students get distinctions."
+     },
+     {
+      "mark": "p1",
+      "text": "This is the VP-Internal Subject Hypothesis (VPISH).",
+      "min": 0,
+      "say": "This is the V P Internal Subject Hypothesis (VPISH)."
+     },
+     {
+      "mark": "p2",
+      "text": "The subject then moves from spec-VP to spec-TP: A-movement.",
+      "min": 0,
+      "say": "The subject then moves from spec V P to spec T P: ay movement."
+     },
+     {
+      "mark": null,
+      "text": "For example: Some students should get distinctions.",
+      "min": 0,
+      "say": "For example: Some students should get distinctions."
+     },
+     {
+      "mark": "p3",
+      "text": "Quotatives and idioms support VPISH.",
+      "min": 0,
+      "say": "Quotatives and idioms support VPISH."
+     },
+     {
+      "mark": null,
+      "text": "For example: ‘It wasn’t me’, said Mary · All hell will break loose.",
+      "min": 0,
+      "say": "For example: 'It wasn't me', said Mary . All hell will break loose."
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "A-movement.",
+      "min": 0,
+      "say": "ay movement."
+     },
+     {
+      "mark": "s0",
+      "text": "Arrested merges with its internal argument the suspect to form a V-bar.",
+      "min": 3.0,
+      "say": "Arrested merges with its internal argument the suspect to form a V bar."
+     },
+     {
+      "mark": "s1",
+      "text": "The V-bar merges with the external argument the police to form VP.",
+      "min": 0,
+      "say": "The V bar merges with the external argument the police to form V P."
+     },
+     {
+      "mark": "s2",
+      "text": "A finite auxiliary has an [epp] feature requiring a specifier.",
+      "min": 0,
+      "say": "A finite auxiliary has an E P P feature requiring a specifier."
+     },
+     {
+      "mark": "s3",
+      "text": "The police moves from spec-VP to spec-TP by A-movement.",
+      "min": 0,
+      "say": "The police moves from spec V P to spec T P by ay movement."
+     }
+    ]
+   },
+   {
+    "id": "theta",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Arguments and thematic roles.",
+      "min": 0,
+      "say": "Arguments and thematic roles."
+     },
+     {
+      "mark": "p0",
+      "text": "Arguments play different semantic roles: theme, agent, experiencer, locative, goal, source.",
+      "min": 1.4,
+      "say": "Arguments play different semantic roles: theme, agent, experiencer, locative, goal, source."
+     },
+     {
+      "mark": "p1",
+      "text": "An argument is θ-marked by merger with a predicative expression: in The police have arrested the suspect, the suspect is theme and the police agent.",
+      "min": 0,
+      "say": "An argument is theta-marked by merger with a predicative expression: in The police have arrested the suspect, the suspect is theme and the police agent."
+     },
+     {
+      "mark": "p2",
+      "text": "θ-criterion: each argument bears one and only one θ-role, and each θ-role is assigned to one and only one argument.",
+      "min": 0,
+      "say": "theta-criterion: each argument bears one and only one theta-role, and each theta-role is assigned to one and only one argument."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the θ-criterion require?",
+      "min": 0,
+      "say": "What does the theta-criterion require?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Every clause has an agent.",
+      "min": 0,
+      "say": "Option one: Every clause has an agent."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Each argument bears exactly one θ-role, and each θ-role goes to exactly one argument.",
+      "min": 0,
+      "say": "Option two: Each argument bears exactly one theta-role, and each theta-role goes to exactly one argument."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Every verb has an external argument.",
+      "min": 0,
+      "say": "Option three: Every verb has an external argument."
+     }
+    ]
+   },
+   {
+    "id": "unacc",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Unaccusative and passive predicates.",
+      "min": 0,
+      "say": "Unaccusative and passive predicates."
+     },
+     {
+      "mark": "p0",
+      "text": "The argument of an unaccusative verb (arise, remain, occur) originates as its complement but gets nominative, not accusative, case.",
+      "min": 1.4,
+      "say": "The argument of an unaccusative verb (arise, remain, occur) originates as its complement but gets nominative, not accusative, case."
+     },
+     {
+      "mark": "p1",
+      "text": "A passive subject originates as the thematic complement of a subjectless passive participle.",
+      "min": 0,
+      "say": "A passive subject originates as the thematic complement of a subjectless passive participle."
+     },
+     {
+      "mark": "p2",
+      "text": "It raises to spec-TP by A-movement to satisfy the [epp] feature of T.",
+      "min": 0,
+      "say": "It raises to spec T P by ay movement to satisfy the E P P feature of T."
+     },
+     {
+      "mark": "p3",
+      "text": "Passivisation can be long-distance, and idiomatic subjects support this.",
+      "min": 0,
+      "say": "Passivisation can be long-distance, and idiomatic subjects support this."
+     },
+     {
+      "mark": null,
+      "text": "For example: Little heed is thought to have been paid to their proposal.",
+      "min": 0,
+      "say": "For example: Little heed is thought to have been paid to their proposal."
+     }
+    ]
+   },
+   {
+    "id": "t2",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Raising.",
+      "min": 0,
+      "say": "Raising."
+     },
+     {
+      "mark": "s0",
+      "text": "All hell originates as the subject of the lower predicate broken loose.",
+      "min": 3.0,
+      "say": "All hell originates as the subject of the lower predicate broken loose."
+     },
+     {
+      "mark": "s1",
+      "text": "Appear takes the infinitive TP as its complement.",
+      "min": 0,
+      "say": "Appear takes the infinitive T P as its complement."
+     },
+     {
+      "mark": "s2",
+      "text": "All hell raises to become the subject of would by A-movement.",
+      "min": 0,
+      "say": "All hell raises to become the subject of would by ay movement."
+     }
+    ]
+   },
+   {
+    "id": "rc",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Raising versus control.",
+      "min": 0,
+      "say": "Raising versus control."
+     },
+     {
+      "mark": "p0",
+      "text": "Seem and appear are raising predicates: their subjects originate inside the infinitive complement and raise.",
+      "min": 1.4,
+      "say": "Seem and appear are raising predicates: their subjects originate inside the infinitive complement and raise."
+     },
+     {
+      "mark": "p1",
+      "text": "Control predicates θ-mark their subjects, and have a CP complement.",
+      "min": 0,
+      "say": "Control predicates theta-mark their subjects, and have a C P complement."
+     },
+     {
+      "mark": "p2",
+      "text": "Raising predicates do not θ-mark their subjects.",
+      "min": 0,
+      "say": "Raising predicates do not theta-mark their subjects."
+     },
+     {
+      "mark": "p3",
+      "text": "Unlike control predicates, raising predicates preserve truth-functional equivalence under passivisation.",
+      "min": 0,
+      "say": "Unlike control predicates, raising predicates preserve truth-functional equivalence under passivisation."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What is true of raising predicates like seem and appear?",
+      "min": 0,
+      "say": "What is true of raising predicates like seem and appear?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: They θ-mark their subject.",
+      "min": 0,
+      "say": "Option one: They theta-mark their subject."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Their subject originates inside the infinitive complement.",
+      "min": 0,
+      "say": "Option two: Their subject originates inside the infinitive complement."
+     },
+     {
+      "mark": null,
+      "text": "Option three: They take a CP complement.",
+      "min": 0,
+      "say": "Option three: They take a C P complement."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Subjects originate inside VP and move to spec-TP by A-movement (VPISH).",
+      "min": 1.0,
+      "say": "Subjects originate inside V P and move to spec T P by ay movement (VPISH)."
+     },
+     {
+      "mark": "w1",
+      "text": "Arguments get θ-roles by merger with a predicate, one role per argument.",
+      "min": 0,
+      "say": "Arguments get theta-roles by merger with a predicate, one role per argument."
+     },
+     {
+      "mark": "w2",
+      "text": "Passive and raising subjects start in a lower clause or complement position and raise.",
+      "min": 0,
+      "say": "Passive and raising subjects start in a lower clause or complement position and raise."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 7, A-movement. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 7, ay movement. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch08": {
+  "number": 8,
+  "title": "Agreement, case and movement",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 8. Agreement, case and movement.",
+      "min": 0,
+      "say": "Chapter 8. Agreement, case and movement."
+     },
+     {
+      "mark": "sub",
+      "text": "Features, probes and goals.",
+      "min": 2.5,
+      "say": "Features, probes and goals."
+     }
+    ]
+   },
+   {
+    "id": "agr",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Agreement and case.",
+      "min": 0,
+      "say": "Agreement and case."
+     },
+     {
+      "mark": "p0",
+      "text": "Nominative case is assigned to a nominal that agrees in person and number with a finite T.",
+      "min": 1.4,
+      "say": "Nominative case is assigned to a nominal that agrees in person and number with a finite T."
+     },
+     {
+      "mark": "p1",
+      "text": "Some features enter the derivation already valued: the tense feature of T, and the person and number (φ) features of nominals.",
+      "min": 0,
+      "say": "Some features enter the derivation already valued: the tense feature of T, and the person and number (phi) features of nominals."
+     },
+     {
+      "mark": "p2",
+      "text": "Others start unvalued: the φ-features of T and the case feature of nominals. They get values during the derivation.",
+      "min": 0,
+      "say": "Others start unvalued: the phi-features of T and the case feature of nominals. They get values during the derivation."
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Valuing features.",
+      "min": 0,
+      "say": "Valuing features."
+     },
+     {
+      "mark": "s0",
+      "text": "He carries valued person and number features (third person, singular).",
+      "min": 3.0,
+      "say": "He carries valued person and number features (third person, singular)."
+     },
+     {
+      "mark": "s1",
+      "text": "T has unvalued φ-features, so it is an active probe.",
+      "min": 0,
+      "say": "T has unvalued phi-features, so it is an active probe."
+     },
+     {
+      "mark": "s2",
+      "text": "Feature-Copying: T’s φ-features get their values from he.",
+      "min": 0,
+      "say": "Feature-Copying: T's phi-features get their values from he."
+     },
+     {
+      "mark": "s3",
+      "text": "In turn he gets nominative case, and its unvalued case feature is valued.",
+      "min": 0,
+      "say": "In turn he gets nominative case, and its unvalued case feature is valued."
+     }
+    ]
+   },
+   {
+    "id": "feat",
+    "kind": "compare",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Interpretable and uninterpretable features.",
+      "min": 0,
+      "say": "Interpretable and uninterpretable features."
+     },
+     {
+      "mark": "h0",
+      "text": "Interpretable.",
+      "min": 1.2,
+      "say": "Interpretable."
+     },
+     {
+      "mark": "r0_0",
+      "text": "Enter the derivation already valued.",
+      "min": 0,
+      "say": "Enter the derivation already valued."
+     },
+     {
+      "mark": "r0_1",
+      "text": "For example tense on T, φ-features on a nominal.",
+      "min": 0,
+      "say": "For example tense on T, phi-features on a nominal."
+     },
+     {
+      "mark": "h1",
+      "text": "Uninterpretable.",
+      "min": 1.2,
+      "say": "Uninterpretable."
+     },
+     {
+      "mark": "r1_0",
+      "text": "Initially unvalued.",
+      "min": 0,
+      "say": "Initially unvalued."
+     },
+     {
+      "mark": "r1_1",
+      "text": "For example φ-features on T, case on a nominal.",
+      "min": 0,
+      "say": "For example phi-features on T, case on a nominal."
+     },
+     {
+      "mark": "r1_2",
+      "text": "Must be deleted before the semantic component, or the derivation crashes.",
+      "min": 0,
+      "say": "Must be deleted before the semantic component, or the derivation crashes."
+     }
+    ]
+   },
+   {
+    "id": "pg",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Probes and goals.",
+      "min": 0,
+      "say": "Probes and goals."
+     },
+     {
+      "mark": "p0",
+      "text": "Agreement and case involve a relation between an active probe and an active goal.",
+      "min": 1.4,
+      "say": "Agreement and case involve a relation between an active probe and an active goal."
+     },
+     {
+      "mark": "p1",
+      "text": "Probe and goal are active only if they carry an uninterpretable feature.",
+      "min": 0,
+      "say": "Probe and goal are active only if they carry an uninterpretable feature."
+     },
+     {
+      "mark": "p2",
+      "text": "Feature-Deletion removes uninterpretable features so they do not feed the semantic component, which cannot read them.",
+      "min": 0,
+      "say": "Feature-Deletion removes uninterpretable features so they do not feed the semantic component, which cannot read them."
+     },
+     {
+      "mark": "p3",
+      "text": "Only a φ-complete head can delete an uninterpretable feature of its goal.",
+      "min": 0,
+      "say": "Only a phi-complete head can delete an uninterpretable feature of its goal."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why must uninterpretable features be deleted?",
+      "min": 0,
+      "say": "Why must uninterpretable features be deleted?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: They would be pronounced twice.",
+      "min": 0,
+      "say": "Option one: They would be pronounced twice."
+     },
+     {
+      "mark": null,
+      "text": "Option two: They are illegible in the semantic component, so the derivation would crash.",
+      "min": 0,
+      "say": "Option two: They are illegible in the semantic component, so the derivation would crash."
+     },
+     {
+      "mark": null,
+      "text": "Option three: They block Merge of T.",
+      "min": 0,
+      "say": "Option three: They block Merge of T."
+     }
+    ]
+   },
+   {
+    "id": "exp",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Expletive it and there.",
+      "min": 0,
+      "say": "Expletive it and there."
+     },
+     {
+      "mark": "p0",
+      "text": "Expletive it enters with uninterpretable third-person and singular features, valued by T.",
+      "min": 1.4,
+      "say": "Expletive it enters with uninterpretable third-person and singular features, valued by T."
+     },
+     {
+      "mark": null,
+      "text": "For example: It is said that he has taken bribes.",
+      "min": 0,
+      "say": "For example: It is said that he has taken bribes."
+     },
+     {
+      "mark": "p1",
+      "text": "Weather it is quasi-referential and may originate as an argument inside VP.",
+      "min": 0,
+      "say": "Weather it is quasi-referential and may originate as an argument inside V P."
+     },
+     {
+      "mark": "p2",
+      "text": "Chomsky: there is merged directly in spec-TP and probes a φ-complete T.",
+      "min": 0,
+      "say": "Chomsky: there is merged directly in spec T P and probes a phi-complete T."
+     },
+     {
+      "mark": "p3",
+      "text": "An alternative analysis has expletives originate within VP.",
+      "min": 0,
+      "say": "An alternative analysis has expletives originate within V P."
+     }
+    ]
+   },
+   {
+    "id": "mov",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Movement and agreement.",
+      "min": 0,
+      "say": "Movement and agreement."
+     },
+     {
+      "mark": "p0",
+      "text": "Movement involves agreement between an active probe with an [epp] feature and an active goal.",
+      "min": 1.4,
+      "say": "Movement involves agreement between an active probe with an E P P feature and an active goal."
+     },
+     {
+      "mark": "p1",
+      "text": "T’s [epp] feature can be satisfied by merging an expletive in spec-TP, or by moving the closest active matching goal there.",
+      "min": 0,
+      "say": "T's E P P feature can be satisfied by merging an expletive in spec T P, or by moving the closest active matching goal there."
+     },
+     {
+      "mark": "p2",
+      "text": "Merger or movement into spec-TP deletes T’s [epp] feature.",
+      "min": 0,
+      "say": "Merger or movement into spec T P deletes T's E P P feature."
+     }
+    ]
+   },
+   {
+    "id": "inf",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "EPP in infinitives.",
+      "min": 0,
+      "say": "E P P in infinitives."
+     },
+     {
+      "mark": "p0",
+      "text": "In control infinitives, PRO gets null case via agreement with a φ-complete T carrying null tense.",
+      "min": 1.4,
+      "say": "In control infinitives, big pro gets null case via agreement with a phi-complete T carrying null tense."
+     },
+     {
+      "mark": "p1",
+      "text": "T in control clauses has an [epp] feature that moves PRO to spec-TP.",
+      "min": 0,
+      "say": "T in control clauses has an E P P feature that moves big pro to spec T P."
+     },
+     {
+      "mark": "p2",
+      "text": "T in raising, passive and ECM infinitives is defective: it has [epp] and person features, but lacks number.",
+      "min": 0,
+      "say": "T in raising, passive and E C M infinitives is defective: it has E P P and person features, but lacks number."
+     },
+     {
+      "mark": "p3",
+      "text": "So A-movement is successive-cyclic: the argument raises to a lower spec-TP before a higher one.",
+      "min": 0,
+      "say": "So ay movement is successive-cyclic: the argument raises to a lower spec T P before a higher one."
+     },
+     {
+      "mark": "p4",
+      "text": "If all movement is local, wh-movement is successive-cyclic too (the topic of Chapter 10).",
+      "min": 0,
+      "say": "If all movement is local, W H movement is successive-cyclic too (the topic of Chapter 10)."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What is defective about T in a raising infinitive?",
+      "min": 0,
+      "say": "What is defective about T in a raising infinitive?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It lacks an [epp] feature.",
+      "min": 0,
+      "say": "Option one: It lacks an E P P feature."
+     },
+     {
+      "mark": null,
+      "text": "Option two: It lacks tense altogether.",
+      "min": 0,
+      "say": "Option two: It lacks tense altogether."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It lacks the number feature that a φ-complete T has.",
+      "min": 0,
+      "say": "Option three: It lacks the number feature that a phi-complete T has."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Agreement values unvalued φ-features, and nominative case goes to the nominal that agrees with finite T.",
+      "min": 1.0,
+      "say": "Agreement values unvalued phi-features, and nominative case goes to the nominal that agrees with finite T."
+     },
+     {
+      "mark": "w1",
+      "text": "Uninterpretable features must be deleted, or the derivation crashes.",
+      "min": 0,
+      "say": "Uninterpretable features must be deleted, or the derivation crashes."
+     },
+     {
+      "mark": "w2",
+      "text": "T’s [epp] feature can be satisfied by an expletive or by movement; defective T leads to successive-cyclic A-movement.",
+      "min": 0,
+      "say": "T's E P P feature can be satisfied by an expletive or by movement; defective T leads to successive-cyclic ay movement."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 8, Agreement, case and movement. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 8, Agreement, case and movement. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch09": {
+  "number": 9,
+  "title": "Split projections",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 9. Split projections.",
+      "min": 0,
+      "say": "Chapter 9. Split projections."
+     },
+     {
+      "mark": "sub",
+      "text": "Splitting CP, and VP shells with light verbs.",
+      "min": 2.5,
+      "say": "Splitting C P, and V P shells with light verbs."
+     }
+    ]
+   },
+   {
+    "id": "cp",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Splitting CP.",
+      "min": 0,
+      "say": "Splitting C P."
+     },
+     {
+      "mark": "p0",
+      "text": "Rizzi: clauses with preposed focus or topic expressions split CP into Force, Topic and Focus projections.",
+      "min": 1.4,
+      "say": "Rizzi: clauses with preposed focus or topic expressions split C P into Force, Topic and Focus projections."
+     },
+     {
+      "mark": "p1",
+      "text": "The Focus head is strong in finite clauses in English; Topic and Force heads are not.",
+      "min": 0,
+      "say": "The Focus head is strong in finite clauses in English; Topic and Force heads are not."
+     },
+     {
+      "mark": "p2",
+      "text": "Relative and exclamative wh-expressions move to spec-ForceP.",
+      "min": 0,
+      "say": "Relative and exclamative W H expressions move to spec Force P."
+     },
+     {
+      "mark": "p3",
+      "text": "Interrogative wh-expressions move to spec-FocP in main clauses, and to spec-ForceP in complement clauses.",
+      "min": 0,
+      "say": "Interrogative W H expressions move to spec Focus P in main clauses, and to spec Force P in complement clauses."
+     }
+    ]
+   },
+   {
+    "id": "fin",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Finiteness and the split CP.",
+      "min": 0,
+      "say": "Finiteness and the split C P."
+     },
+     {
+      "mark": "p0",
+      "text": "Topic and focus",
+      "min": 1.4,
+      "say": "Topic and focus"
+     },
+     {
+      "mark": null,
+      "text": "For example: ForceP > TopP > FocP > FinP.",
+      "min": 0,
+      "say": "For example: Force P > Topic P > Focus P > FinP."
+     },
+     {
+      "mark": "p1",
+      "text": "Topic only",
+      "min": 0,
+      "say": "Topic only"
+     },
+     {
+      "mark": null,
+      "text": "For example: ForceP > TopP > FinP.",
+      "min": 0,
+      "say": "For example: Force P > Topic P > FinP."
+     },
+     {
+      "mark": "p2",
+      "text": "Focus only",
+      "min": 0,
+      "say": "Focus only"
+     },
+     {
+      "mark": null,
+      "text": "For example: ForceP > FocP > FinP.",
+      "min": 0,
+      "say": "For example: Force P > Focus P > FinP."
+     },
+     {
+      "mark": "p3",
+      "text": "Neither: a simple CP, with force and finiteness syncretised on one C head.",
+      "min": 0,
+      "say": "Neither: a simple C P, with force and finiteness syncretised on one C head."
+     }
+    ]
+   },
+   {
+    "id": "shell",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Splitting the VP.",
+      "min": 0,
+      "say": "Splitting the V P."
+     },
+     {
+      "mark": "p0",
+      "text": "Chomsky, Larson and Hale: a VP splits into an inner VP core headed by a lexical verb and an outer vP shell headed by an affixal light verb.",
+      "min": 1.4,
+      "say": "Chomsky, Larson and Hale: a V P splits into an inner V P core headed by a lexical verb and an outer little v P shell headed by an affixal light verb."
+     },
+     {
+      "mark": "p1",
+      "text": "Ergative verbs like roll are used intransitively and transitively.",
+      "min": 0,
+      "say": "Ergative verbs like roll are used intransitively and transitively."
+     },
+     {
+      "mark": null,
+      "text": "For example: The ball rolled down the hill · They rolled the ball down the hill.",
+      "min": 0,
+      "say": "For example: The ball rolled down the hill . They rolled the ball down the hill."
+     },
+     {
+      "mark": "p2",
+      "text": "In the transitive version, a causative light verb takes an agent subject, and roll raises from V to v.",
+      "min": 0,
+      "say": "In the transitive version, a causative light verb takes an agent subject, and roll raises from V to v."
+     },
+     {
+      "mark": "p3",
+      "text": "The distribution of adverbs supports the shell analysis.",
+      "min": 0,
+      "say": "The distribution of adverbs supports the shell analysis."
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "A vP shell.",
+      "min": 0,
+      "say": "A little v P shell."
+     },
+     {
+      "mark": "s0",
+      "text": "Inner VP: the ball is the specifier of roll, down the hill its complement.",
+      "min": 3.0,
+      "say": "Inner V P: the ball is the specifier of roll, down the hill its complement."
+     },
+     {
+      "mark": "s1",
+      "text": "A causative light verb merges with the VP; the agent they is its specifier.",
+      "min": 0,
+      "say": "A causative light verb merges with the V P; the agent they is its specifier."
+     },
+     {
+      "mark": "s2",
+      "text": "Roll raises from V to v.",
+      "min": 0,
+      "say": "Roll raises from V to v."
+     },
+     {
+      "mark": "s3",
+      "text": "They raises from spec-vP to spec-TP.",
+      "min": 0,
+      "say": "They raises from spec little v P to spec T P."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "In They rolled the ball down the hill, what does the causative light verb do?",
+      "min": 0,
+      "say": "In They rolled the ball down the hill, what does the causative light verb do?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Assigns accusative to they.",
+      "min": 0,
+      "say": "Option one: Assigns accusative to they."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Takes the agent as its specifier, and roll raises from V to v.",
+      "min": 0,
+      "say": "Option two: Takes the agent as its specifier, and roll raises from V to v."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Acts as a null complementiser.",
+      "min": 0,
+      "say": "Option three: Acts as a null complementiser."
+     }
+    ]
+   },
+   {
+    "id": "more",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "More VP shells.",
+      "min": 0,
+      "say": "More V P shells."
+     },
+     {
+      "mark": "p0",
+      "text": "Resultatives and double-object structures have VP shells.",
+      "min": 1.4,
+      "say": "Resultatives and double-object structures have V P shells."
+     },
+     {
+      "mark": null,
+      "text": "For example: turn the litmus-paper red · get the teacher a present.",
+      "min": 0,
+      "say": "For example: turn the litmus-paper red . get the teacher a present."
+     },
+     {
+      "mark": "p1",
+      "text": "Object-control structures have you as subject of decide, and what as subject of a causative light verb.",
+      "min": 0,
+      "say": "Object-control structures have you as subject of decide, and what as subject of a causative light verb."
+     },
+     {
+      "mark": null,
+      "text": "For example: What decided you to take syntax?.",
+      "min": 0,
+      "say": "For example: What decided you to take syntax?."
+     },
+     {
+      "mark": "p2",
+      "text": "Shells extend to simple transitives, unergatives (with object incorporation), unaccusatives, raising and locative inversion.",
+      "min": 0,
+      "say": "Shells extend to simple transitives, unergatives (with object incorporation), unaccusatives, raising and locative inversion."
+     },
+     {
+      "mark": null,
+      "text": "For example: Down the hill will roll the ball.",
+      "min": 0,
+      "say": "For example: Down the hill will roll the ball."
+     }
+    ]
+   },
+   {
+    "id": "acc",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Accusative case and TrP.",
+      "min": 0,
+      "say": "Accusative case and TrP."
+     },
+     {
+      "mark": "p0",
+      "text": "Accusative is assigned to a case-unvalued goal by a φ-complete transitive light verb, one with an external argument.",
+      "min": 1.4,
+      "say": "Accusative is assigned to a case-unvalued goal by a phi-complete transitive light verb, one with an external argument."
+     },
+     {
+      "mark": "p1",
+      "text": "In ECM clauses the infinitive subject raises to spec-VP of prove, and prove raises to v.",
+      "min": 0,
+      "say": "In E C M clauses the infinitive subject raises to spec V P of prove, and prove raises to v."
+     },
+     {
+      "mark": null,
+      "text": "For example: The DA will prove the witness conclusively to have lied.",
+      "min": 0,
+      "say": "For example: The DA will prove the witness conclusively to have lied."
+     },
+     {
+      "mark": "p2",
+      "text": "Problem: the ECM subject is not θ-marked by prove, and a lexical verb having an [epp] feature is odd.",
+      "min": 0,
+      "say": "Problem: the E C M subject is not theta-marked by prove, and a lexical verb having an E P P feature is odd."
+     },
+     {
+      "mark": "p3",
+      "text": "Bowers: transitive verb phrases have a tripartite structure vP + TrP (Transitivity Phrase) + VP.",
+      "min": 0,
+      "say": "Bowers: transitive verb phrases have a tripartite structure little v P plus TrP (Transitivity Phrase) plus V P."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "On Chomsky’s account, what assigns accusative case to an object?",
+      "min": 0,
+      "say": "On Chomsky's account, what assigns accusative case to an object?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Finite T.",
+      "min": 0,
+      "say": "Option one: Finite T."
+     },
+     {
+      "mark": null,
+      "text": "Option two: A φ-complete transitive light verb.",
+      "min": 0,
+      "say": "Option two: A phi-complete transitive light verb."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The complementiser.",
+      "min": 0,
+      "say": "Option three: The complementiser."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "In clauses with topic or focus, CP splits into Force, Topic, Focus and Finiteness projections.",
+      "min": 1.0,
+      "say": "In clauses with topic or focus, C P splits into Force, Topic, Focus and Finiteness projections."
+     },
+     {
+      "mark": "w1",
+      "text": "Verb phrases split into an outer vP shell with a light verb and an inner VP core; the verb raises from V to v.",
+      "min": 0,
+      "say": "Verb phrases split into an outer little v P shell with a light verb and an inner V P core; the verb raises from V to v."
+     },
+     {
+      "mark": "w2",
+      "text": "Shells cover many structures, and accusative case comes from a transitive light verb.",
+      "min": 0,
+      "say": "Shells cover many structures, and accusative case comes from a transitive light verb."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 9, Split projections. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 9, Split projections. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch10": {
+  "number": 10,
+  "title": "Phases",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 10. Phases.",
+      "min": 0,
+      "say": "Chapter 10. Phases."
+     },
+     {
+      "mark": "sub",
+      "text": "Building structure in chunks, and wh-movement through phase edges.",
+      "min": 2.5,
+      "say": "Building structure in chunks, and W H movement through phase edges."
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Syntax in phases.",
+      "min": 0,
+      "say": "Syntax in phases."
+     },
+     {
+      "mark": "p0",
+      "text": "The computational component holds only limited syntactic structure in working memory at any one time.",
+      "min": 1.4,
+      "say": "The computational component holds only limited syntactic structure in working memory at any one time."
+     },
+     {
+      "mark": "p1",
+      "text": "Clause structure is built in phases: CP and transitive vP are phases.",
+      "min": 0,
+      "say": "Clause structure is built in phases: C P and transitive little v P are phases."
+     },
+     {
+      "mark": "p2",
+      "text": "At the end of each phase, its domain (the complement of the phase head) is transferred to the phonological and semantic components.",
+      "min": 0,
+      "say": "At the end of each phase, its domain (the complement of the phase head) is transferred to the phonological and semantic components."
+     },
+     {
+      "mark": "p3",
+      "text": "Neither the domain nor anything inside it is accessible to later syntactic operations.",
+      "min": 0,
+      "say": "Neither the domain nor anything inside it is accessible to later syntactic operations."
+     }
+    ]
+   },
+   {
+    "id": "np",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Which structures are not phases?.",
+      "min": 0,
+      "say": "Which structures are not phases?."
+     },
+     {
+      "mark": "p0",
+      "text": "Intransitive vPs are not phases.",
+      "min": 1.4,
+      "say": "Intransitive little v Ps are not phases."
+     },
+     {
+      "mark": "p1",
+      "text": "Defective clauses, TPs with no extended projection into CP, are not phases.",
+      "min": 0,
+      "say": "Defective clauses, T Ps with no extended projection into C P, are not phases."
+     },
+     {
+      "mark": "p2",
+      "text": "So A-movement can leave their complement.",
+      "min": 0,
+      "say": "So ay movement can leave their complement."
+     },
+     {
+      "mark": null,
+      "text": "For example: Numerous problems are thought to remain in Utopia.",
+      "min": 0,
+      "say": "For example: Numerous problems are thought to remain in Utopia."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why must long-distance wh-movement stop at intermediate spec-CP positions?",
+      "min": 0,
+      "say": "Why must long-distance W H movement stop at intermediate spec C P positions?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Spec-CP is where case is assigned.",
+      "min": 0,
+      "say": "Option one: spec C P is where case is assigned."
+     },
+     {
+      "mark": null,
+      "text": "Option two: CP is a phase, and only constituents at its edge can be accessed later.",
+      "min": 0,
+      "say": "Option two: C P is a phase, and only constituents at its edge can be accessed later."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Complementisers attract wh-words.",
+      "min": 0,
+      "say": "Option three: Complementisers attract W H words."
+     }
+    ]
+   },
+   {
+    "id": "ch",
+    "kind": "chain",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Wh-movement stops at each phase edge.",
+      "min": 0,
+      "say": "W H movement stops at each phase edge."
+     },
+     {
+      "mark": null,
+      "text": "What do you think Mary said?.",
+      "min": 0,
+      "say": "What do you think Mary said?."
+     },
+     {
+      "mark": "b0",
+      "text": "Object of said. start.",
+      "min": 2.2,
+      "say": "Object of said. start."
+     },
+     {
+      "mark": "b1",
+      "text": "Spec-vP. edge of lower vP.",
+      "min": 0,
+      "say": "spec little v P. edge of lower little v P."
+     },
+     {
+      "mark": "b2",
+      "text": "Spec-CP. edge of lower CP.",
+      "min": 0,
+      "say": "spec C P. edge of lower C P."
+     },
+     {
+      "mark": "b3",
+      "text": "Spec-vP. edge of upper vP.",
+      "min": 0,
+      "say": "spec little v P. edge of upper little v P."
+     },
+     {
+      "mark": "b4",
+      "text": "Spec-CP. final landing site.",
+      "min": 0,
+      "say": "spec C P. final landing site."
+     }
+    ]
+   },
+   {
+    "id": "ev",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Evidence for successive cyclicity.",
+      "min": 0,
+      "say": "Evidence for successive cyclicity."
+     },
+     {
+      "mark": "p0",
+      "text": "Through spec-CP: preposition stranding in Afrikaans, quantifier-stranding in West Ulster English, wh-copying in adult and child grammars, wh-marking of complementisers.",
+      "min": 1.4,
+      "say": "Through spec C P: preposition stranding in Afrikaans, quantifier-stranding in West Ulster English, W H copying in adult and child grammars, W H marking of complementisers."
+     },
+     {
+      "mark": "p1",
+      "text": "Through spec-vP: have-cliticisation in English, wh-marking of verbs in Chamorro, past-participle agreement in French, mutation in Welsh, multiple wh-questions in Spanish.",
+      "min": 0,
+      "say": "Through spec little v P: have-cliticisation in English, W H marking of verbs in Chamorro, past-participle agreement in French, mutation in Welsh, multiple W H questions in Spanish."
+     }
+    ]
+   },
+   {
+    "id": "sel",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Open questions.",
+      "min": 0,
+      "say": "Open questions."
+     },
+     {
+      "mark": "p0",
+      "text": "Only a subarray of the lexical array is accessed on any given phase.",
+      "min": 1.4,
+      "say": "Only a subarray of the lexical array is accessed on any given phase."
+     },
+     {
+      "mark": "p1",
+      "text": "Intransitive light verbs may have a wh-attracting [epp] feature and yet not be phases (evidence: multiple wh-questions in Spanish).",
+      "min": 0,
+      "say": "Intransitive light verbs may have a W H attracting E P P feature and yet not be phases (evidence: multiple W H questions in Spanish)."
+     },
+     {
+      "mark": "p2",
+      "text": "DP and PP may also be phases, though that needs extra assumptions.",
+      "min": 0,
+      "say": "D P and P P may also be phases, though that needs extra assumptions."
+     }
+    ]
+   },
+   {
+    "id": "drive",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "What drives A-bar movement?.",
+      "min": 0,
+      "say": "What drives ay bar movement?."
+     },
+     {
+      "mark": "p0",
+      "text": "An interrogative wh-word has an interpretable Q-feature and an uninterpretable wh-feature, which makes it active.",
+      "min": 1.4,
+      "say": "An interrogative W H word has an interpretable Q feature and an uninterpretable W H feature, which makes it active."
+     },
+     {
+      "mark": "p1",
+      "text": "An interrogative C has uninterpretable, unvalued Q- and P-features; a non-interrogative C can bear P but not Q.",
+      "min": 0,
+      "say": "An interrogative C has uninterpretable, unvalued Q- and P features; a non-interrogative C can bear P but not Q."
+     },
+     {
+      "mark": "p2",
+      "text": "This requires yes–no questions to contain an interrogative operator, such as a null counterpart of whether, in spec-CP.",
+      "min": 0,
+      "say": "This requires yes no questions to contain an interrogative operator, such as a null counterpart of whether, in spec C P."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Which of these is NOT a phase?",
+      "min": 0,
+      "say": "Which of these is NOT a phase?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: CP.",
+      "min": 0,
+      "say": "Option one: C P."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Transitive vP.",
+      "min": 0,
+      "say": "Option two: Transitive little v P."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Intransitive vP.",
+      "min": 0,
+      "say": "Option three: Intransitive little v P."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Clauses are built in phases (CP and transitive vP); at the end of a phase, its domain is transferred and frozen.",
+      "min": 1.0,
+      "say": "Clauses are built in phases (C P and transitive little v P); at the end of a phase, its domain is transferred and frozen."
+     },
+     {
+      "mark": "w1",
+      "text": "Only the edge of a phase stays accessible, so A-bar movement is successive-cyclic through spec-CP and spec-vP.",
+      "min": 0,
+      "say": "Only the edge of a phase stays accessible, so ay bar movement is successive-cyclic through spec C P and spec little v P."
+     },
+     {
+      "mark": "w2",
+      "text": "Evidence comes from many languages: Afrikaans, West Ulster English, Chamorro, French, Welsh and Spanish.",
+      "min": 0,
+      "say": "Evidence comes from many languages: Afrikaans, West Ulster English, Chamorro, French, Welsh and Spanish."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 10, Phases. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 10, Phases. Well done."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A-movement · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 7, title: "A-movement", minutes: 9, next: '../ch08/' };
+
+const { N, W, TR } = K;
+const BEATS = [
+  K.intro('intro', 'Chapter 7', 'A-movement', 'Subjects, thematic roles, passives and raising'),
+  K.points('vpish', 'Subjects inside VP', 'Subjects start inside VP', [
+    { t: 'Belfast English suggests that subjects originate within VP.', e: 'There should some students get distinctions' },
+    'This is the VP-Internal Subject Hypothesis (VPISH).',
+    { t: 'The subject then moves from spec-VP to spec-TP: A-movement.', e: 'Some students should get distinctions' },
+    { t: 'Quotatives and idioms support VPISH.', e: '‘It wasn’t me’, said Mary · All hell will break loose' },
+  ]),
+  K.tree('t1', 'A-movement',
+    N('TP', [W('D', 'the police', { id: 'sub' }), N('T′', [W('T', 'have', { id: 't' }), N('VP', [TR('D', 'the police', 'tsub'), N('V′', [W('V', 'arrested', { id: 'v' }), W('D', 'the suspect', { id: 'obj' })])])])]),
+    [{ t: 'Arrested merges with its internal argument the suspect to form a V-bar.', hl: ['v', 'obj'] },
+     { t: 'The V-bar merges with the external argument the police to form VP.', hl: ['tsub'] },
+     { t: 'A finite auxiliary has an [epp] feature requiring a specifier.', hl: ['t'] },
+     { t: 'The police moves from spec-VP to spec-TP by A-movement.', hl: ['sub', 'tsub'], arr: ['a1'] }],
+    [{ id: 'a1', from: 'tsub', to: 'sub', kind: 'move' }]),
+  K.points('theta', 'Thematic roles', 'Arguments and thematic roles', [
+    'Arguments play different semantic roles: theme, agent, experiencer, locative, goal, source.',
+    'An argument is θ-marked by merger with a predicative expression: in The police have arrested the suspect, the suspect is theme and the police agent.',
+    'θ-criterion: each argument bears one and only one θ-role, and each θ-role is assigned to one and only one argument.',
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-theta', q: 'What does the θ-criterion require?',
+    o: ['Every clause has an agent', 'Each argument bears exactly one θ-role, and each θ-role goes to exactly one argument', 'Every verb has an external argument'], a: 1,
+    yes: 'Right: a one-to-one match between arguments and θ-roles.',
+    w: ['Many clauses have no agent.', 'Unaccusatives and passives lack an external argument.'],
+  }]),
+  K.points('unacc', 'Unaccusatives and passives', 'Unaccusative and passive predicates', [
+    'The argument of an unaccusative verb (arise, remain, occur) originates as its complement but gets nominative, not accusative, case.',
+    'A passive subject originates as the thematic complement of a subjectless passive participle.',
+    'It raises to spec-TP by A-movement to satisfy the [epp] feature of T.',
+    { t: 'Passivisation can be long-distance, and idiomatic subjects support this.', e: 'Little heed is thought to have been paid to their proposal' },
+  ]),
+  K.tree('t2', 'Raising',
+    N('TP', [W('D', 'all hell', { id: 'sub' }), N('T′', [W('T', 'would'), N('VP', [W('V', 'appear', { id: 'v' }), N('TP', [TR('D', 'all hell', 't1'), N('T′', [W('T', 'to'), W('VP', 'have broken loose')])])])])]),
+    [{ t: 'All hell originates as the subject of the lower predicate broken loose.', hl: ['t1'] },
+     { t: 'Appear takes the infinitive TP as its complement.', hl: ['v'] },
+     { t: 'All hell raises to become the subject of would by A-movement.', hl: ['sub', 't1'], arr: ['a1'] }],
+    [{ id: 'a1', from: 't1', to: 'sub', kind: 'move' }]),
+  K.points('rc', 'Raising and control', 'Raising versus control', [
+    'Seem and appear are raising predicates: their subjects originate inside the infinitive complement and raise.',
+    'Control predicates θ-mark their subjects, and have a CP complement.',
+    'Raising predicates do not θ-mark their subjects.',
+    'Unlike control predicates, raising predicates preserve truth-functional equivalence under passivisation.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-raise', q: 'What is true of raising predicates like seem and appear?',
+    o: ['They θ-mark their subject', 'Their subject originates inside the infinitive complement', 'They take a CP complement'], a: 1,
+    yes: 'Right: the subject raises from the lower clause.',
+    w: ['That describes control predicates.', 'A CP complement is a mark of control predicates.'],
+  }]),
+  K.summary('wrap', [
+    'Subjects originate inside VP and move to spec-TP by A-movement (VPISH).',
+    'Arguments get θ-roles by merger with a predicate, one role per argument.',
+    'Passive and raising subjects start in a lower clause or complement position and raise.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-belf', q: 'What do Belfast English structures like There should some students get distinctions suggest?',
+      o: ['Subjects originate in spec-CP', 'Subjects originate inside VP', 'There is the real subject'], a: 1,
+      yes: 'Right: the subject can be stranded inside VP.',
+      w: ['The evidence points to VP, not CP.', 'Some students is the subject; it stays in spec-VP.'] },
+    { id: 'p-amove', q: 'Which of these is an A-movement?',
+      o: ['A passive subject moving to spec-TP', 'Wh-movement to spec-CP', 'T-to-C movement'], a: 0,
+      yes: 'Right: spec-TP is an A-position.',
+      w: ['Spec-CP is an A-bar position.', 'T-to-C is head movement.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

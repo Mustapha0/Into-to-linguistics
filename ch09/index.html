@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split projections · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 9, title: "Split projections", minutes: 9, next: '../ch10/' };
+
+const { N, W, TR } = K;
+const BEATS = [
+  K.intro('intro', 'Chapter 9', 'Split projections', 'Splitting CP, and VP shells with light verbs'),
+  K.points('cp', 'Split CP', 'Splitting CP', [
+    'Rizzi: clauses with preposed focus or topic expressions split CP into Force, Topic and Focus projections.',
+    'The Focus head is strong in finite clauses in English; Topic and Force heads are not.',
+    'Relative and exclamative wh-expressions move to spec-ForceP.',
+    'Interrogative wh-expressions move to spec-FocP in main clauses, and to spec-ForceP in complement clauses.',
+  ]),
+  K.points('fin', 'Finiteness', 'Finiteness and the split CP', [
+    { t: 'Topic and focus', e: 'ForceP > TopP > FocP > FinP' },
+    { t: 'Topic only', e: 'ForceP > TopP > FinP' },
+    { t: 'Focus only', e: 'ForceP > FocP > FinP' },
+    'Neither: a simple CP, with force and finiteness syncretised on one C head.',
+  ]),
+  K.points('shell', 'vP shells', 'Splitting the VP', [
+    'Chomsky, Larson and Hale: a VP splits into an inner VP core headed by a lexical verb and an outer vP shell headed by an affixal light verb.',
+    { t: 'Ergative verbs like roll are used intransitively and transitively.', e: 'The ball rolled down the hill · They rolled the ball down the hill' },
+    'In the transitive version, a causative light verb takes an agent subject, and roll raises from V to v.',
+    'The distribution of adverbs supports the shell analysis.',
+  ]),
+  K.tree('t1', 'A vP shell',
+    N('TP', [W('D', 'they', { id: 'sub' }), N('T′', [W('T', '[past]'), N('vP', [TR('D', 'they', 'tsub'), N('v′', [W('v', 'rolled', { id: 'v' }), N('VP', [W('D', 'the ball', { id: 'ball' }), N('V′', [TR('V', 'rolled', 'tv'), W('PP', 'down the hill', { id: 'pp' })])])])])])]),
+    [{ t: 'Inner VP: the ball is the specifier of roll, down the hill its complement.', hl: ['ball', 'pp'] },
+     { t: 'A causative light verb merges with the VP; the agent they is its specifier.', hl: ['tsub', 'v'] },
+     { t: 'Roll raises from V to v.', hl: ['v', 'tv'], arr: ['a1'] },
+     { t: 'They raises from spec-vP to spec-TP.', hl: ['sub', 'tsub'], arr: ['a2'] }],
+    [{ id: 'a1', from: 'tv', to: 'v', kind: 'head' }, { id: 'a2', from: 'tsub', to: 'sub', kind: 'move' }]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-shell', q: 'In They rolled the ball down the hill, what does the causative light verb do?',
+    o: ['Assigns accusative to they', 'Takes the agent as its specifier, and roll raises from V to v', 'Acts as a null complementiser'], a: 1,
+    yes: 'Right: v introduces the agent, and V-to-v gives rolled.',
+    w: ['They is the subject and gets nominative from T.', 'Complementisers belong to the CP layer.'],
+  }]),
+  K.points('more', 'More shells', 'More VP shells', [
+    { t: 'Resultatives and double-object structures have VP shells.', e: 'turn the litmus-paper red · get the teacher a present' },
+    { t: 'Object-control structures have you as subject of decide, and what as subject of a causative light verb.', e: 'What decided you to take syntax?' },
+    { t: 'Shells extend to simple transitives, unergatives (with object incorporation), unaccusatives, raising and locative inversion.', e: 'Down the hill will roll the ball' },
+  ]),
+  K.points('acc', 'Accusative case', 'Accusative case and TrP', [
+    'Accusative is assigned to a case-unvalued goal by a φ-complete transitive light verb, one with an external argument.',
+    { t: 'In ECM clauses the infinitive subject raises to spec-VP of prove, and prove raises to v.', e: 'The DA will prove the witness conclusively to have lied' },
+    'Problem: the ECM subject is not θ-marked by prove, and a lexical verb having an [epp] feature is odd.',
+    'Bowers: transitive verb phrases have a tripartite structure vP + TrP (Transitivity Phrase) + VP.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-acc', q: 'On Chomsky’s account, what assigns accusative case to an object?',
+    o: ['Finite T', 'A φ-complete transitive light verb', 'The complementiser'], a: 1,
+    yes: 'Right: a transitive v with an external argument.',
+    w: ['Finite T assigns nominative case.', 'Complementisers assign nominative or null case in the earlier account.'],
+  }]),
+  K.summary('wrap', [
+    'In clauses with topic or focus, CP splits into Force, Topic, Focus and Finiteness projections.',
+    'Verb phrases split into an outer vP shell with a light verb and an inner VP core; the verb raises from V to v.',
+    'Shells cover many structures, and accusative case comes from a transitive light verb.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-split', q: 'What does the split CP analysis add to clauses with preposed topic or focus?',
+      o: ['A second TP', 'Separate Force, Topic, Focus and Finiteness projections', 'A null determiner'], a: 1,
+      yes: 'Right: CP splits into several projections.',
+      w: ['Nothing is added at the TP level.', 'Determiners belong to nominals.'] },
+    { id: 'p-vp', q: 'Which describes a vP shell?',
+      o: ['An outer vP headed by a light verb above an inner VP core', 'A VP inside a CP', 'Two coordinated VPs'], a: 0,
+      yes: 'Right: the verb raises from V to v.',
+      w: ['That is a clausal complement, not a shell.', 'Coordination is a different structure.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

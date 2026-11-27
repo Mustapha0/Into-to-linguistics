@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Words · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 2, title: "Words", minutes: 8, next: '../ch03/' };
+
+const BEATS = [
+  K.intro('intro', 'Chapter 2', 'Words', 'Grammatical categories, functional categories and features'),
+  K.points('cat', 'Categorising words', 'How do we categorise a word?', [
+    'Semantic criteria have to be used with care.',
+    'Morphological criteria look at inflectional and derivational properties.',
+    'Syntactic criteria look at the positions a word can occupy in phrases and sentences.',
+    'Substitution is the test used in problematic cases.',
+  ]),
+  K.compare('lf', 'Lexical and functional', 'Two kinds of category', [
+    { h: 'Lexical (substantive)', color: COL.good, items: ['Members have substantive lexical content.', 'For example nouns, verbs and adjectives.'] },
+    { h: 'Functional', color: COL.whole, items: ['Serve only to mark grammatical properties such as number, person and case.', 'Determiners (D) and quantifiers (Q)', 'Pronouns', 'Auxiliaries and infinitival to (T)', 'Complementisers (C)'] },
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-crit', q: 'Which criteria tend to be more reliable than semantic ones for categorising words?',
+    o: ['Word length and spelling', 'Morphological and syntactic criteria', 'The order of sounds in the word'], a: 1,
+    yes: 'Right: inflection, derivation and syntactic position are more reliable than meaning.',
+    w: ['Length and spelling say nothing about category.', 'Sound order is not a categorial criterion.'],
+  }]),
+  K.points('dq', 'Determiners, quantifiers, pronouns', 'Determiners, quantifiers and pronouns', [
+    'D and Q differ from adjectives: they precede (not follow) adjectives, cannot be stacked, and restrict what they can modify (a takes a singular count nominal).',
+    'English has at least three kinds of pronoun: N-pronouns like one, Q-pronouns like several, D-pronouns like this.',
+    'Personal pronouns like he are also treated as D-pronouns, though not without problems.',
+  ]),
+  K.points('aux', 'Auxiliaries, to and C', 'Auxiliaries, infinitival to and complementisers', [
+    'Auxiliaries are the functional counterparts of verbs: they encode tense, mood, voice and aspect rather than a specific action.',
+    'Unlike lexical verbs, auxiliaries undergo inversion.',
+    'Infinitival to differs from prepositional to: it patterns with finite auxiliaries, e.g. both allow ellipsis of their complement.',
+    'Finite auxiliaries and infinitival to are exponents of T: will marks finite tense, to non-finite tense.',
+    'Complementisers (that, if, for) are C: they mark the force of a complement clause.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-t', q: 'Finite auxiliaries and infinitival to are exponents of which category?',
+    o: ['C (complementiser)', 'D (determiner)', 'T (tense)'], a: 2,
+    yes: 'Right: will marks finite tense and to marks non-finite tense.',
+    w: ['Complementisers such as that or if mark clause force.', 'Determiners such as the and a combine with nouns.'],
+  }]),
+  K.points('feat', 'Features', 'Categories and features', [
+    'A category label describes only some of a word’s grammatical properties.',
+    'A fuller description needs grammatical features.',
+    'Chomsky’s claim: even categorial properties can be described as features, so all grammatical properties of words are sets of features.',
+  ]),
+  K.summary('wrap', [
+    'Words are categorised mainly by morphological and syntactic criteria, with substitution as a test.',
+    'Functional categories include D, Q, pronouns, auxiliaries and to (T), and complementisers (C).',
+    'All grammatical properties of a word can be seen as a set of features.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-qpro', q: 'Which of these is a Q-pronoun?',
+      o: ['one', 'several', 'this'], a: 1,
+      yes: 'Right: several is a Q-pronoun.',
+      w: ['One is an N-pronoun.', 'This is a D-pronoun.'] },
+    { id: 'p-aux', q: 'What separates auxiliaries from lexical verbs?',
+      o: ['They mark the force of a complement clause', 'They encode tense, mood, voice or aspect rather than a specific action', 'They always follow adjectives'], a: 1,
+      yes: 'Right: auxiliaries are functors that encode verb-related grammatical properties.',
+      w: ['That is the job of complementisers.', 'Auxiliaries have no special relation to adjective order.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

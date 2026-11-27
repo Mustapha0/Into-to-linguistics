@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structure · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 3, title: "Structure", minutes: 9, next: '../ch04/' };
+
+const { N, W } = K;
+const BEATS = [
+  K.intro('intro', 'Chapter 3', 'Structure', 'How words are merged into phrases and sentences'),
+  K.points('merge', 'Merge', 'Building structure by Merge', [
+    'Complex phrases are built by successive binary merger: each Merge combines two constituents into a larger one.',
+    'A finite tense auxiliary merges with a verbal complement to form an intermediate T-bar.',
+    'The T-bar merges with a subject to form TP.',
+    'A finite T has an [epp] feature: it requires a subject.',
+  ]),
+  K.tree('t1', 'Build a clause',
+    N('TP', [W('D', 'it', { id: 'd' }), N('T′', [W('T', 'may', { id: 't' }), W('V', 'rain', { id: 'v' })], { id: 'tb' })], { id: 'tp' }),
+    [{ t: 'Merge the auxiliary may with the verb rain.', hl: ['t', 'v'] },
+     { t: 'The result is an intermediate projection: the T-bar may rain.', hl: ['tb'] },
+     { t: 'Merge the T-bar with the subject it to form the TP It may rain.', hl: ['d', 'tp'] },
+     { t: 'Finite T has an [epp] feature, which is why the TP needs a subject.', hl: ['t'] }]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-merge', q: 'How is the clause It may rain built?',
+    o: ['Merge it with may, then add rain', 'Merge may with rain to form a T-bar, then merge the T-bar with it', 'Merge it with rain, then add may as a specifier'], a: 1,
+    yes: 'Right: may + rain gives T-bar, and T-bar + it gives TP.',
+    w: ['That order would not give a T-bar containing may and rain.', 'May is the head of the clause, not a specifier.'],
+  }]),
+  K.tree('t2', 'Complementisers',
+    N('CP', [W('C', 'that', { id: 'c' }), N('TP', [W('D', 'it'), N('T′', [W('T', 'may'), W('V', 'rain')])], { id: 'tp' })], { id: 'cp' }),
+    [{ t: 'A clause introduced by a complementiser is a CP.', hl: ['cp'] },
+     { t: 'C merges with a TP complement.', hl: ['c', 'tp'] },
+     { t: 'Every node is binary: at most two daughters.', hl: [] }]),
+  K.tree('t3', 'Specifiers',
+    N('PP', [W('ADV', 'right', { id: 'sp' }), N('P′', [W('P', 'on', { id: 'p' }), N('DP', [W('D', 'the'), W('N', 'nose')], { id: 'dp' })], { id: 'pb' })], { id: 'pp' }),
+    [{ t: 'The head on merges with its complement the nose: the intermediate P-bar.', hl: ['p', 'dp', 'pb'] },
+     { t: 'The P-bar merges with a preceding specifier, right, giving the PP.', hl: ['sp', 'pp'] },
+     { t: 'A TP like he has resigned has the same shape: T-bar plus specifier.', hl: [] }]),
+  K.points('test', 'Testing structure', 'Testing for constituents', [
+    'Coordination, substitution and preposing are tests for constituent structure.',
+    'Items with little or no substantive lexical content generally cannot be preposed.',
+    'Functional Head Constraint: the complement of a certain type of functional head (e.g. a determiner or complementiser) cannot be moved on its own.',
+    'A maximal projection is the largest expression headed by a given word in a given structure.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-fhc', q: 'What does the Functional Head Constraint bar?',
+    o: ['Moving the complement of a functional head such as D or C on its own', 'Merging a head with a specifier', 'Coordinating two TPs'], a: 0,
+    yes: 'Right: such complements cannot be preposed by themselves.',
+    w: ['Specifiers are freely merged with intermediate projections.', 'Coordination is a test for constituents, not something barred.'],
+  }]),
+  K.points('rel', 'Relations and bare phrase structure', 'Relations between constituents', [
+    'c-command plays a central role in syntax, for example in anaphor binding.',
+    'Traditional category and projection-level labels are potentially redundant.',
+    'Chomsky has been seeking a theory of bare phrase structure.',
+  ]),
+  K.summary('wrap', [
+    'Phrases and clauses are built by binary Merge: head + complement gives an intermediate projection, + specifier gives an extended one.',
+    'Finite T has an [epp] feature requiring a subject; C + TP gives CP.',
+    'Constituents are tested by coordination, substitution and preposing.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-max', q: 'What is a maximal projection?',
+      o: ['The first projection above a head', 'The largest expression headed by a particular word in a given structure', 'A head with no complement'], a: 1,
+      yes: 'Right: it is the full phrase headed by that word.',
+      w: ['That is an intermediate projection.', 'Heads and projections are different things.'] },
+    { id: 'p-cc', q: 'Which relation is central to, for example, anaphor binding?',
+      o: ['Adjacency', 'Linear precedence only', 'c-command'], a: 2,
+      yes: 'Right: c-command plays a central role in syntax.',
+      w: ['Adjacency is not what binding depends on.', 'Precedence alone is not enough; structural relations matter.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

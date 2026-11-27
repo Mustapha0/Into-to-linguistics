@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agreement, case and movement · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 8, title: "Agreement, case and movement", minutes: 9, next: '../ch09/' };
+
+const { N, W } = K;
+const BEATS = [
+  K.intro('intro', 'Chapter 8', 'Agreement, case and movement', 'Features, probes and goals'),
+  K.points('agr', 'Agreement and case', 'Agreement and case', [
+    'Nominative case is assigned to a nominal that agrees in person and number with a finite T.',
+    'Some features enter the derivation already valued: the tense feature of T, and the person and number (φ) features of nominals.',
+    'Others start unvalued: the φ-features of T and the case feature of nominals. They get values during the derivation.',
+  ]),
+  K.tree('t1', 'Valuing features',
+    N('TP', [W('D', 'he', { id: 'd' }), N('T′', [W('T', 'has', { id: 't' }), W('V', 'left')])]),
+    [{ t: 'He carries valued person and number features (third person, singular).', hl: ['d'] },
+     { t: 'T has unvalued φ-features, so it is an active probe.', hl: ['t'] },
+     { t: 'Feature-Copying: T’s φ-features get their values from he.', hl: ['t', 'd'], arr: ['a1'] },
+     { t: 'In turn he gets nominative case, and its unvalued case feature is valued.', hl: ['d'] }],
+    [{ id: 'a1', from: 't', to: 'd', kind: 'agree' }]),
+  K.compare('feat', 'Interpretable features', 'Interpretable and uninterpretable features', [
+    { h: 'Interpretable', color: COL.good, items: ['Enter the derivation already valued.', 'For example tense on T, φ-features on a nominal.'] },
+    { h: 'Uninterpretable', color: COL.whole, items: ['Initially unvalued.', 'For example φ-features on T, case on a nominal.', 'Must be deleted before the semantic component, or the derivation crashes.'] },
+  ]),
+  K.points('pg', 'Probe and goal', 'Probes and goals', [
+    'Agreement and case involve a relation between an active probe and an active goal.',
+    'Probe and goal are active only if they carry an uninterpretable feature.',
+    'Feature-Deletion removes uninterpretable features so they do not feed the semantic component, which cannot read them.',
+    'Only a φ-complete head can delete an uninterpretable feature of its goal.',
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-del', q: 'Why must uninterpretable features be deleted?',
+    o: ['They would be pronounced twice', 'They are illegible in the semantic component, so the derivation would crash', 'They block Merge of T'], a: 1,
+    yes: 'Right: illegible features at the semantic interface crash the derivation.',
+    w: ['Spell-out is not the issue.', 'Merge is not blocked by features.'],
+  }]),
+  K.points('exp', 'Expletives', 'Expletive it and there', [
+    { t: 'Expletive it enters with uninterpretable third-person and singular features, valued by T.', e: 'It is said that he has taken bribes' },
+    'Weather it is quasi-referential and may originate as an argument inside VP.',
+    'Chomsky: there is merged directly in spec-TP and probes a φ-complete T.',
+    'An alternative analysis has expletives originate within VP.',
+  ]),
+  K.points('mov', 'Movement as agreement', 'Movement and agreement', [
+    'Movement involves agreement between an active probe with an [epp] feature and an active goal.',
+    'T’s [epp] feature can be satisfied by merging an expletive in spec-TP, or by moving the closest active matching goal there.',
+    'Merger or movement into spec-TP deletes T’s [epp] feature.',
+  ]),
+  K.points('inf', 'Infinitives', 'EPP in infinitives', [
+    'In control infinitives, PRO gets null case via agreement with a φ-complete T carrying null tense.',
+    'T in control clauses has an [epp] feature that moves PRO to spec-TP.',
+    'T in raising, passive and ECM infinitives is defective: it has [epp] and person features, but lacks number.',
+    'So A-movement is successive-cyclic: the argument raises to a lower spec-TP before a higher one.',
+    'If all movement is local, wh-movement is successive-cyclic too (the topic of Chapter 10).',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-def', q: 'What is defective about T in a raising infinitive?',
+    o: ['It lacks an [epp] feature', 'It lacks tense altogether', 'It lacks the number feature that a φ-complete T has'], a: 2,
+    yes: 'Right: it has [epp] and person but no number.',
+    w: ['It does carry an uninterpretable [epp] feature.', 'Infinitival T carries non-finite tense.'],
+  }]),
+  K.summary('wrap', [
+    'Agreement values unvalued φ-features, and nominative case goes to the nominal that agrees with finite T.',
+    'Uninterpretable features must be deleted, or the derivation crashes.',
+    'T’s [epp] feature can be satisfied by an expletive or by movement; defective T leads to successive-cyclic A-movement.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-nom', q: 'Nominative case is assigned to a nominal that…',
+      o: ['Is c-commanded by a transitive verb', 'Agrees in person and number with a finite T', 'Moves to spec-CP'], a: 1,
+      yes: 'Right: agreement is integral to nominative case assignment.',
+      w: ['That describes the setting for accusative case.', 'Spec-CP is an A-bar position, unrelated to nominative.'] },
+    { id: 'p-unval', q: 'Which feature starts out unvalued?',
+      o: ['The tense feature of T', 'The person feature of a nominal', 'The case feature of a nominal'], a: 2,
+      yes: 'Right: nominals’ case features are valued during the derivation.',
+      w: ['Tense on T enters already valued.', 'Person and number on a nominal enter already valued.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

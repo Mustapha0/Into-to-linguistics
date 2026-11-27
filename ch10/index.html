@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phases · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 10, title: "Phases", minutes: 8 };
+
+const BEATS = [
+  K.intro('intro', 'Chapter 10', 'Phases', 'Building structure in chunks, and wh-movement through phase edges'),
+  K.points('ph', 'Phases', 'Syntax in phases', [
+    'The computational component holds only limited syntactic structure in working memory at any one time.',
+    'Clause structure is built in phases: CP and transitive vP are phases.',
+    'At the end of each phase, its domain (the complement of the phase head) is transferred to the phonological and semantic components.',
+    'Neither the domain nor anything inside it is accessible to later syntactic operations.',
+  ]),
+  K.points('np', 'Non-phases', 'Which structures are not phases?', [
+    'Intransitive vPs are not phases.',
+    'Defective clauses, TPs with no extended projection into CP, are not phases.',
+    { t: 'So A-movement can leave their complement.', e: 'Numerous problems are thought to remain in Utopia' },
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-edge', q: 'Why must long-distance wh-movement stop at intermediate spec-CP positions?',
+    o: ['Spec-CP is where case is assigned', 'CP is a phase, and only constituents at its edge can be accessed later', 'Complementisers attract wh-words'], a: 1,
+    yes: 'Right: only the edge of a phase is accessible to later operations.',
+    w: ['Case assignment is not the reason.', 'The reason is the phase, not the complementiser.'],
+  }]),
+  K.chain('ch', 'Successive cyclic', 'Wh-movement stops at each phase edge', 'What do you think Mary said?', [
+    { l: 'Object of said', s: 'start' },
+    { l: 'Spec-vP', s: 'edge of lower vP' },
+    { l: 'Spec-CP', s: 'edge of lower CP' },
+    { l: 'Spec-vP', s: 'edge of upper vP' },
+    { l: 'Spec-CP', s: 'final landing site' },
+  ]),
+  K.points('ev', 'Evidence', 'Evidence for successive cyclicity', [
+    'Through spec-CP: preposition stranding in Afrikaans, quantifier-stranding in West Ulster English, wh-copying in adult and child grammars, wh-marking of complementisers.',
+    'Through spec-vP: have-cliticisation in English, wh-marking of verbs in Chamorro, past-participle agreement in French, mutation in Welsh, multiple wh-questions in Spanish.',
+  ]),
+  K.points('sel', 'Questions about phases', 'Open questions', [
+    'Only a subarray of the lexical array is accessed on any given phase.',
+    'Intransitive light verbs may have a wh-attracting [epp] feature and yet not be phases (evidence: multiple wh-questions in Spanish).',
+    'DP and PP may also be phases, though that needs extra assumptions.',
+  ]),
+  K.points('drive', 'What drives wh-movement', 'What drives A-bar movement?', [
+    'An interrogative wh-word has an interpretable Q-feature and an uninterpretable wh-feature, which makes it active.',
+    'An interrogative C has uninterpretable, unvalued Q- and P-features; a non-interrogative C can bear P but not Q.',
+    'This requires yes–no questions to contain an interrogative operator, such as a null counterpart of whether, in spec-CP.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-nonph', q: 'Which of these is NOT a phase?',
+    o: ['CP', 'Transitive vP', 'Intransitive vP'], a: 2,
+    yes: 'Right: intransitive vPs are not phases, and neither are defective clauses.',
+    w: ['CP is a phase.', 'Transitive vP is a phase.'],
+  }]),
+  K.summary('wrap', [
+    'Clauses are built in phases (CP and transitive vP); at the end of a phase, its domain is transferred and frozen.',
+    'Only the edge of a phase stays accessible, so A-bar movement is successive-cyclic through spec-CP and spec-vP.',
+    'Evidence comes from many languages: Afrikaans, West Ulster English, Chamorro, French, Welsh and Spanish.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-transfer', q: 'What happens to a phase’s domain at the end of the phase?',
+      o: ['It is transferred to the phonological and semantic components, and becomes inaccessible', 'It moves to the edge', 'It is deleted without being interpreted'], a: 0,
+      yes: 'Right: nothing in it can be targeted by later operations.',
+      w: ['Only constituents already at the edge move on.', 'It is interpreted, not discarded.'] },
+    { id: 'p-stop', q: 'Where must what stop on its way to the matrix spec-CP?',
+      o: ['Nowhere: it moves in one step', 'Only at spec-TP', 'At the edge of each phase it passes: spec-CP and spec-vP'], a: 2,
+      yes: 'Right: it moves successive-cyclically through the phase edges.',
+      w: ['A one-step move would cross a phase and be blocked.', 'Spec-TP is not a phase edge.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

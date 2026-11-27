@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Null constituents · Minimalist Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 4, title: "Null constituents", minutes: 9, next: '../ch05/' };
+
+const { N, W } = K;
+const BEATS = [
+  K.intro('intro', 'Chapter 4', 'Null constituents', 'Silent items with real grammatical properties'),
+  K.points('subj', 'Null subjects', 'Null subjects', [
+    'Null subjects come in finite, imperative, truncated and non-finite types.',
+    'Control infinitive clauses have a null PRO subject.',
+    'PRO can refer to an expression in a higher clause, to an entity in the discourse, or have arbitrary reference.',
+  ]),
+  K.points('nullt', 'Null T', 'Null tense', [
+    { t: 'Elliptical clauses are TPs headed by a null (ellipsed) auxiliary.', e: 'He could have helped her or [she have helped him]' },
+    { t: 'Auxiliariless finite clauses have a TP headed by an abstract tense affix, lowered onto the verb by Affix Hopping in the PF component.', e: 'He enjoys syntax' },
+    { t: 'Bare infinitive clauses are TPs headed by a null variant of infinitival to.', e: 'I have never known [him tell a lie]' },
+    'So every finite and infinitive clause contains a TP headed by an overt or null T.',
+  ]),
+  K.tree('t1', 'Affix Hopping',
+    N('TP', [W('D', 'he', { id: 'd' }), N('T′', [W('T', 'Tns', { id: 't' }), N('VP', [W('V', 'enjoy', { id: 'v' }), W('N', 'syntax')])])]),
+    [{ t: 'The clause has a TP headed by an abstract tense affix, Tns.', hl: ['t'] },
+     { t: 'In the PF component the unattached affix lowers onto the closest head below it, the verb.', hl: ['t', 'v'], arr: ['a1'] },
+     { t: 'Result: enjoys. (VP simplified here.)', hl: ['v'] }],
+    [{ id: 'a1', from: 't', to: 'v', kind: 'head' }]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-hop', q: 'In He enjoys syntax, what happens to the abstract tense affix?',
+    o: ['It raises to C', 'It lowers onto the verb in the PF component', 'It is deleted without a trace'], a: 1,
+    yes: 'Right: this is Affix Hopping.',
+    w: ['That would be movement in the syntax, to a higher head.', 'The affix surfaces as the verb’s -s ending.'],
+  }]),
+  K.points('nullc', 'Null C', 'Null complementisers', [
+    'All finite clauses are CPs; those with no overt complementiser have a null C encoding clause force.',
+    'Infinitive complements of want-class verbs, and control infinitives, are also CPs.',
+    'So all canonical clauses are CPs.',
+    'ECM clauses like I believe [him to be innocent] are defective: TPs, not CPs.',
+  ]),
+  K.compare('cmp', 'CP and TP', 'Canonical versus defective clauses', [
+    { h: 'CP clauses', color: COL.good, items: ['Finite clauses, with an overt or null C.', 'Control infinitives (null C).', 'Infinitive complements of want-class verbs.'] },
+    { h: 'TP clauses', color: COL.whole, items: ['ECM clauses with an accusative subject.', 'No extended projection into CP.', 'I believe [him to be innocent]'] },
+  ]),
+  K.points('case', 'Case', 'Case properties of subjects', [
+    'A transitive head assigns accusative case to a nominal it c-commands.',
+    'An intransitive finite complementiser assigns nominative case to a nominal it c-commands.',
+    'A null intransitive non-finite complementiser assigns null case to a pronoun it c-commands.',
+    'Earliness Principle: a nominal is case-marked by the closest case-assigner that c-commands it.',
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-nom', q: 'In this chapter’s analysis, what assigns nominative case?',
+    o: ['A transitive verb', 'A null non-finite complementiser', 'An intransitive finite complementiser'], a: 2,
+    yes: 'Right: it assigns nominative to a nominal it c-commands.',
+    w: ['A transitive head assigns accusative case.', 'That head assigns null case, to PRO.'],
+  }]),
+  K.tree('t2', 'Null determiners',
+    N('DP', [W('D', 'ø', { id: 'd' }), W('N', 'Italians', { id: 'n' })], { id: 'dp' }),
+    [{ t: 'Bare nominal arguments like Italians in Italians love opera are DPs.', hl: ['dp'] },
+     { t: 'They are headed by a null determiner.', hl: ['d'] },
+     { t: 'It is third person, selects a singular mass or plural count noun, and has a generic or partitive meaning.', hl: ['d', 'n'] }]),
+  K.summary('wrap', [
+    'Null constituents have no sound but real grammatical and semantic properties.',
+    'Every finite and infinitive clause has a TP headed by an overt or null T; canonical clauses are CPs, while ECM clauses are TPs.',
+    'Case is assigned by the closest c-commanding assigner; bare nominals have a null determiner.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-pro', q: 'What can PRO refer to?',
+      o: ['Only the subject of the same clause', 'An expression in a higher clause, an entity in the discourse, or arbitrary reference', 'Only an object'], a: 1,
+      yes: 'Right: PRO can be controlled, discourse-linked or arbitrary.',
+      w: ['PRO is the subject of an infinitive and is not tied to its own clause’s subject.', 'Nothing restricts PRO to objects.'] },
+    { id: 'p-ecm', q: 'What are ECM clauses like him to be innocent in I believe him to be innocent?',
+      o: ['Full CPs with a null C', 'Bare VPs', 'Defective clauses: TPs, not CPs'], a: 2,
+      yes: 'Right: they lack an extended projection into CP.',
+      w: ['Canonical clauses are CPs, but ECM clauses are defective.', 'They contain a T and a subject, so they are TPs.'] },
+  ], true),
+  K.finish(),
+];
+
+
+K.boot(BEATS);
+</script>
+</body>
+</html>
